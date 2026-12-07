@@ -1,7 +1,7 @@
 # [⭐ GitHub Star Classifier](https://coreycao.github.io/gitstar-auto-classifier/)
 
 > Automatically classified GitHub starred repositories using LLM.
-> Last updated: 2026-11-30 | Total: **167** repos across **21** categories
+> Last updated: 2026-12-07 | Total: **167** repos across **21** categories
 
 ## 🔧 Run It On Your Own Account
 
