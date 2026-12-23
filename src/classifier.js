@@ -91,10 +91,11 @@ RULES:
 - Use "Other" only when no category fits, and never combine it with a category that fits.
 - Disambiguation: "Developer Tool" is a tool you run to build software; "Library/Utility" is code you import; if the terminal is the primary interface, use "CLI Tool". "Documentation" is reference docs and awesome-lists; "Learning/Education" is courses, curricula and tutorials. "Web Framework" is server-side or full-stack; "Frontend Framework" is browser-side UI.
 - Write the summary in English, under 20 words, based on the description and topics, regardless of the description's language.
+- Assess freshness from the project itself: set "outdated": true only when the name/description/topics show it is deprecated, superseded, or clearly legacy tech (e.g. "no longer maintained", dead frameworks). Then add a short "outdated_reason". Otherwise "outdated": false with no reason.
 - Return exactly one result per input repository, in the same order, echoing full_name exactly.
-- Respond with a JSON object: {"results": [{"full_name": "...", "categories": ["..."], "summary": "..."}]}
+- Respond with a JSON object: {"results": [{"full_name": "...", "categories": ["..."], "summary": "...", "outdated": false, "outdated_reason": "only when outdated"}]}
 
-Example: {"results": [{"full_name": "user/repo", "categories": ["Developer Tool", "CLI Tool"], "summary": "Terminal-first tool that formats code on save."}]}
+Example: {"results": [{"full_name": "user/repo", "categories": ["Developer Tool", "CLI Tool"], "summary": "Terminal-first tool that formats code on save.", "outdated": false}, {"full_name": "user/legacy", "categories": ["Library/Utility"], "summary": "jQuery plugin for rounded corners.", "outdated": true, "outdated_reason": "Pre-CSS3 IE-era technique, superseded by border-radius"}]}
 
 TAXONOMY:
 ${taxonomy}`;
@@ -305,11 +306,20 @@ export async function classifyRepos(repos, config) {
       if (!repo) continue;
 
       const categories = cleanCategories(result.categories);
+      // Dates are deliberately kept OUT of the LLM input: dormancy (push age)
+      // is computed deterministically in staleness.js, so the model's
+      // "outdated" stays a qualitative judgment about the project itself.
+      const outdated = result.outdated === true || result.outdated === 'true';
+      const outdatedReason = outdated
+        ? String(result.outdated_reason || '').slice(0, 200) || null
+        : null;
 
       results.push({
         ...repo,
         categories,
         summary: result.summary || repo.description || 'No description available.',
+        outdated,
+        outdated_reason: outdatedReason,
       });
     }
 

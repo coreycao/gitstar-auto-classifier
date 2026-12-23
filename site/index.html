@@ -215,6 +215,11 @@
   .plate-meta .starcount { color: var(--faint); }
   .plate-meta .starcount b { color: var(--gold); font-weight: 400; margin-right: .2rem; }
   .plate-cats { display: flex; gap: .35rem; flex-wrap: wrap; }
+  .flags { display: flex; gap: .45rem; flex-wrap: wrap; }
+  .flag {
+    font-size: .72rem; color: var(--dust);
+  }
+  .flag.warn { color: var(--gold-hi); }
   .chip {
     font-size: .7rem; padding: .05rem .5rem;
     border: 1px solid var(--line-hi); border-radius: 999px;
@@ -372,9 +377,14 @@ function getCategoryCounts() {
   }
   return counts;
 }
+const flagged = (r) => Boolean(r.archived || r.dormant || r.outdated);
+const REVIEW = '__review__';
+
 function filteredRepos() {
   let repos = Object.entries(DATA.repos).map(([name, r]) => ({ fullName: name, ...r }));
-  if (activeCategory !== 'All') {
+  if (activeCategory === REVIEW) {
+    repos = repos.filter(flagged);
+  } else if (activeCategory !== 'All') {
     repos = repos.filter((r) => (r.categories || []).includes(activeCategory));
   }
   if (query) {
@@ -474,7 +484,11 @@ function syncChartActive() {
 function buildIndex(counts) {
   const total = Object.keys(DATA.repos).length;
   const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  const reviewCount = Object.values(DATA.repos).filter(flagged).length;
   const items = [`<button class="index-item ${activeCategory === 'All' ? 'active' : ''}" data-cat="All"><span>All stars</span><span class="n">${total}</span></button>`];
+  if (reviewCount > 0) {
+    items.push(`<button class="index-item ${activeCategory === REVIEW ? 'active' : ''}" data-cat="${REVIEW}"><span>⚠ Review</span><span class="n">${reviewCount}</span></button>`);
+  }
   for (const [cat, count] of sorted) {
     items.push(`<button class="index-item ${activeCategory === cat ? 'active' : ''}" data-cat="${esc(cat)}"><span>${esc(cat)}</span><span class="n">${count}</span></button>`);
   }
@@ -500,11 +514,16 @@ function buildPlates() {
       const langColor = LANG_COLORS[r.language] || '#8b8b8b';
       const chips = (r.categories || []).map((c, i) =>
         `<span class="chip ${i === 0 ? 'chip-lead' : ''}">${esc(c)}</span>`).join('');
+      const flags = [];
+      if (r.archived) flags.push('<span class="flag">🗄 archived</span>');
+      if (r.dormant) flags.push(`<span class="flag">💤 ${esc(r.dormant_reason || 'no recent push')}</span>`);
+      if (r.outdated) flags.push(`<span class="flag warn">⚠ ${esc(r.outdated_reason || 'possibly outdated')}</span>`);
       return `
       <article class="plate">
         <h3 class="plate-name">
           <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><span class="spark">✶</span>${esc(r.fullName)}</a>${r.fork ? '<span class="fork">fork</span>' : ''}
         </h3>
+        ${flags.length ? `<div class="flags">${flags.join('')}</div>` : ''}
         <p class="plate-sum">${esc(r.summary || r.description || '')}</p>
         <div class="plate-meta">
           <span class="lang">${r.language ? `<i class="dot" style="background:${langColor}"></i>${esc(r.language)}` : ''}</span>

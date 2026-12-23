@@ -12,6 +12,7 @@ function makeRepo(fullName, extra = {}) {
     homepage: null,
     stargazers_count: 1,
     starred_at: '2026-01-01T00:00:00Z',
+    pushed_at: '2026-01-01T00:00:00Z',
     fork: false,
     archived: false,
     ...extra,
@@ -73,11 +74,16 @@ test('force-refresh path: merge overwrites entries and prune keeps state consist
 
   // Simulate force-refresh: classify ALL starred repos, merge over existing state
   // (failed batches keep old entries), then prune.
-  const classified = [{ ...makeRepo('a/old'), categories: ['New'], summary: 'refreshed' }];
+  const classified = [
+    { ...makeRepo('a/old'), categories: ['New'], summary: 'refreshed', outdated: true, outdated_reason: 'Dead tech' },
+  ];
   mergeClassifications(state, classified);
   pruneUnstarredRepos(stars, state);
 
   assert.equal(state.repos['a/old'].categories[0], 'New'); // overwritten
+  assert.equal(state.repos['a/old'].pushed_at, '2026-01-01T00:00:00Z'); // carried from API fetch
+  assert.equal(state.repos['a/old'].outdated, true); // LLM judgment persisted
+  assert.equal(state.repos['a/old'].outdated_reason, 'Dead tech');
   assert.equal(state.repos['gone/repo'], undefined); // unstarred, pruned
   assert.equal(state.repos['b/new'], undefined); // batch failed, absent (retried next run)
   assert.equal(state.total_classified, 1);

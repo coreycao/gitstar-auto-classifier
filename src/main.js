@@ -2,6 +2,7 @@ import { loadConfig } from './config.js';
 import { fetchAllStarredRepos } from './github-client.js';
 import { loadState, saveState, computeNewRepos, mergeClassifications, pruneUnstarredRepos } from './state.js';
 import { classifyRepos } from './classifier.js';
+import { evaluateDormancy } from './staleness.js';
 import { generateReadme } from './readme-generator.js';
 
 async function main() {
@@ -66,17 +67,37 @@ async function main() {
     state.total_classified = Object.keys(state.repos).length;
   }
 
-  // 7. Save state (include repo/LLM metadata so the Pages site footer self-links)
+  // 7. Refresh deterministic staleness signals for ALL repos (no LLM cost):
+  // pushed_at/archived from this run's fetch, plus computed dormancy.
+  // Runs every time so existing entries age correctly between LLM passes.
+  const repoData = new Map(allRepos.map((r) => [r.full_name, r]));
+  let nArchived = 0, nDormant = 0, nOutdated = 0;
+  for (const [name, entry] of Object.entries(state.repos)) {
+    const fresh = repoData.get(name);
+    if (fresh) {
+      entry.pushed_at = fresh.pushed_at;
+      entry.archived = fresh.archived;
+    }
+    const { dormant, dormant_reason } = evaluateDormancy(entry);
+    entry.dormant = dormant;
+    entry.dormant_reason = dormant_reason;
+    if (entry.archived) nArchived++;
+    if (dormant) nDormant++;
+    if (entry.outdated) nOutdated++;
+  }
+  console.log(`Staleness: ${nArchived} archived, ${nDormant} dormant, ${nOutdated} flagged outdated.`);
+
+  // 8. Save state (include repo/LLM metadata so the Pages site footer self-links)
   state.repo_url = config.repoUrl;
   state.llm_model = config.llmModel;
   await saveState(config.stateFile, state);
   console.log(`State saved to ${config.stateFile}`);
 
-  // 8. Generate README
+  // 9. Generate README
   await generateReadme(state, config.readmeFile, { repoUrl: config.repoUrl, pagesUrl: config.pagesUrl });
   console.log(`README generated at ${config.readmeFile}`);
 
-  // 9. Summary
+  // 10. Summary
   console.log('');
   console.log('='.repeat(40));
   console.log(`✅ Done! Total classified: ${state.total_classified} repos`);

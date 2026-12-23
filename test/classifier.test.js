@@ -127,6 +127,28 @@ test('parse error: retry appends a correction message', async () => {
   }
 });
 
+test('outdated judgment propagates; missing field defaults to false', async () => {
+  const REPO2 = { ...REPO, full_name: 'c/d' };
+  const m = mockFetch(() => llmResponse([
+    { full_name: 'a/b', categories: ['Library/Utility'], summary: 'legacy thing', outdated: true, outdated_reason: 'Superseded by stdlib' },
+    { full_name: 'c/d', categories: ['Testing'], summary: 'fresh thing' },
+  ]));
+
+  try {
+    const out = await classifyRepos([REPO, REPO2], {
+      llmApiKey: 'k', llmBaseUrl: 'https://api.deepseek.com', llmModel: 'deepseek-flash',
+      batchSize: 10, retryBackoffMs: 10,
+    });
+    assert.equal(out.length, 2);
+    assert.equal(out[0].outdated, true);
+    assert.equal(out[0].outdated_reason, 'Superseded by stdlib');
+    assert.equal(out[1].outdated, false);
+    assert.equal(out[1].outdated_reason, null);
+  } finally {
+    m.restore();
+  }
+});
+
 test('thinking param only sent to DeepSeek endpoints', async () => {
   for (const [baseUrl, hasThinking] of [
     ['https://api.deepseek.com', true],
@@ -165,6 +187,8 @@ test('system prompt carries rules, taxonomy and JSON schema', () => {
   assert.match(prompt, /"Other" only when no category fits/);
   assert.match(prompt, /in English/);
   assert.match(prompt, /"results"/);
+  assert.match(prompt, /"outdated"/); // freshness rule + schema field
+  assert.match(prompt, /"outdated_reason"/);
   for (const cat of CATEGORIES) {
     assert.ok(prompt.includes(`- ${cat}: `), `taxonomy entry for "${cat}" missing from prompt`);
   }

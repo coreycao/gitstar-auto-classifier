@@ -78,7 +78,7 @@ export function pruneUnstarredRepos(allRepos, state) {
 /**
  * Merge newly classified repos into the state.
  * @param {object} state - current state (mutated)
- * @param {Array<{full_name: string, categories: string[], summary: string, description: string, language: string|null, topics: string[], html_url: string, homepage: string|null, stargazers_count: number, starred_at: string, fork: boolean, archived: boolean, classified_at: string}>} classifications
+ * @param {Array<{full_name: string, categories: string[], summary: string, description: string, language: string|null, topics: string[], html_url: string, homepage: string|null, stargazers_count: number, starred_at: string, pushed_at: string|null, fork: boolean, archived: boolean, outdated: boolean, outdated_reason: string|null, classified_at: string}>} classifications
  * @returns {object} updated state
  */
 export function mergeClassifications(state, classifications) {
@@ -95,8 +95,11 @@ export function mergeClassifications(state, classifications) {
       homepage: entry.homepage,
       stargazers_count: entry.stargazers_count,
       starred_at: entry.starred_at,
+      pushed_at: entry.pushed_at ?? null,
       fork: entry.fork,
       archived: entry.archived,
+      outdated: entry.outdated === true,
+      outdated_reason: entry.outdated_reason || null,
       classified_at: now,
     };
   }

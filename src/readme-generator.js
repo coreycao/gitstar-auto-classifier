@@ -58,6 +58,8 @@ export async function generateReadme(state, outputPath, options = {}) {
   lines.push('');
 
   // Overview table
+  const flagged = Object.values(repos).filter((r) => r.archived || r.dormant || r.outdated);
+
   lines.push('## 📊 Overview');
   lines.push('');
   lines.push('| Category | Count |');
@@ -65,6 +67,9 @@ export async function generateReadme(state, outputPath, options = {}) {
   for (const cat of sortedCategories) {
     lines.push(`| ${cat} | ${grouped[cat].length} |`);
   }
+  lines.push(`| ⚠️ Flagged for review | ${flagged.length} |`);
+  lines.push('');
+  lines.push(`> Legend: 🗄 archived · 💤 no push in 2+ years (dormant) · ⚠️ judged outdated by the LLM.`);
   lines.push('');
   lines.push('---');
   lines.push('');
@@ -83,7 +88,15 @@ export async function generateReadme(state, outputPath, options = {}) {
       const lang = repo.language || '-';
       const stars = formatStars(repo.stargazers_count);
 
-      lines.push(`| ${link} | ${summary} | ${lang} | ${stars} |`);
+      // Staleness flags: archived 🗄 · dormant 💤 · LLM-judged outdated ⚠️
+      const flags = [
+        repo.archived ? '🗄' : '',
+        repo.dormant ? '💤' : '',
+        repo.outdated ? '⚠️' : '',
+      ].filter(Boolean).join('');
+      const flagStr = flags ? ` ${flags}` : '';
+
+      lines.push(`| ${link}${flagStr} | ${summary} | ${lang} | ${stars} |`);
     }
 
     lines.push('');

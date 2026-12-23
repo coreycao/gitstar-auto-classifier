@@ -55,6 +55,7 @@ export async function fetchAllStarredRepos(username, token = '') {
         homepage: repo.homepage || null,
         stargazers_count: repo.stargazers_count || 0,
         starred_at: item.starred_at || repo.created_at || new Date().toISOString(),
+        pushed_at: repo.pushed_at || null,
         fork: repo.fork || false,
         archived: repo.archived || false,
       });
