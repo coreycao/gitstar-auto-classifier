@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-23T11:39:16.566Z",
-  "total_classified": 171,
+  "last_run": "2026-12-23T12:14:14.081Z",
+  "total_classified": 170,
   "repos": {
     "Arindam200/awesome-ai-apps": {
       "categories": [
@@ -3326,23 +3326,6 @@
       "homepage": "https://keepsafe.github.io/dexcount-gradle-plugin/",
       "stargazers_count": 3071,
       "starred_at": "2018-10-10T08:06:14Z",
-      "fork": false,
-      "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
-    },
-    "JakeWharton/diffuse": {
-      "categories": [
-        "Developer Tool",
-        "CLI Tool"
-      ],
-      "summary": "Terminal tool for diffing Android APKs, AABs, AARs, and JARs.",
-      "description": "Diffuse is a tool for diffing APKs, AABs, AARs, and JARs",
-      "language": "Kotlin",
-      "topics": [],
-      "html_url": "https://github.com/JakeWharton/diffuse",
-      "homepage": null,
-      "stargazers_count": 2189,
-      "starred_at": "2018-10-09T07:45:01Z",
       "fork": false,
       "archived": false,
       "classified_at": "2026-11-17T12:44:06.581Z"
