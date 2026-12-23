@@ -52,7 +52,7 @@ export function loadConfig() {
 
   const llmModel = (process.env.LLM_MODEL || '').trim();
   if (!llmModel) {
-    throw new Error('LLM_MODEL environment variable is required (e.g. deepseek-chat)');
+    throw new Error('LLM_MODEL environment variable is required (e.g. deepseek-flash)');
   }
 
   // Repository identity — auto-derived in GitHub Actions from GITHUB_REPOSITORY ("owner/repo").
@@ -82,8 +82,9 @@ export function loadConfig() {
     stateFile: process.env.STATE_FILE || 'data/classifications.json',
     readmeFile: process.env.README_FILE || 'README.md',
 
-    // Tuning
-    batchSize: parseInt(process.env.BATCH_SIZE || '10', 10),
+    // Tuning. Clamp batchSize: 0 spins the batch loop forever (i += 0 never
+    // advances); NaN sends one empty batch then stops. Both are meaningless.
+    batchSize: Math.max(1, parseInt(process.env.BATCH_SIZE || '10', 10) || 10),
     forceRefresh: (process.env.FORCE_REFRESH || 'false') === 'true',
   };
 }

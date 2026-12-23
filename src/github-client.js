@@ -26,7 +26,12 @@ export async function fetchAllStarredRepos(username, token = '') {
       headers.Authorization = `Bearer ${token}`;
     }
 
-    const response = await fetch(url, { headers });
+    const response = await fetch(url, {
+      headers,
+      // Without a timeout a hung connection stalls the job until the
+      // Actions 6-hour job limit; one slow page should fail fast instead.
+      signal: AbortSignal.timeout(30_000),
+    });
 
     if (!response.ok) {
       const body = await response.text();

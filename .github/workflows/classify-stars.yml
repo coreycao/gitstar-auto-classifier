@@ -24,6 +24,9 @@ concurrency:
 jobs:
   classify:
     runs-on: ubuntu-latest
+    # Hard stop for a wedged run (hung API call, stuck deploy step);
+    # otherwise a stalled job burns the default 6h of runner time.
+    timeout-minutes: 60
 
     steps:
       - name: Checkout repository

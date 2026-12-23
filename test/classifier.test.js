@@ -6,8 +6,145 @@ import {
   buildSystemPrompt,
   buildRepoList,
   cleanCategories,
+  classifyRepos,
   normalizeCategory,
 } from '../src/classifier.js';
+
+const REPO = {
+  full_name: 'a/b',
+  description: 'A tool.',
+  language: 'Rust',
+  topics: ['cli'],
+  fork: false,
+};
+
+/**
+ * Patch globalThis.fetch for one test; returns a push-back of captured bodies.
+ */
+function mockFetch(handler) {
+  const calls = [];
+  const original = globalThis.fetch;
+  globalThis.fetch = async (url, opts) => {
+    calls.push({ url, body: JSON.parse(opts.body) });
+    return handler(calls.length, calls.at(-1));
+  };
+  return {
+    calls,
+    restore: () => { globalThis.fetch = original; },
+  };
+}
+
+function llmResponse(results) {
+  return {
+    ok: true,
+    json: async () => ({
+      choices: [{
+        message: { content: JSON.stringify({ results }) },
+        finish_reason: 'stop',
+      }],
+    }),
+  };
+}
+
+test('transient HTTP error: retry resends the same body, then succeeds', async () => {
+  const m = mockFetch((n) => (n === 1
+    ? { ok: false, status: 429, text: async () => 'rate limited' }
+    : llmResponse([{ full_name: 'a/b', categories: ['CLI Tool'], summary: 'A CLI.' }])));
+
+  try {
+    const out = await classifyRepos([REPO], {
+      llmApiKey: 'k', llmBaseUrl: 'https://api.deepseek.com', llmModel: 'deepseek-flash',
+      batchSize: 10, retryBackoffMs: 10,
+    });
+    assert.equal(out.length, 1);
+    assert.deepEqual(out[0].categories, ['CLI Tool']);
+    // No "fix your last answer" follow-up: the model never answered.
+    assert.equal(m.calls[1].body.messages.length, 2);
+    assert.deepEqual(m.calls[1].body.messages, m.calls[0].body.messages);
+  } finally {
+    m.restore();
+  }
+});
+
+test('network failure: treated as transient, same body resent', async () => {
+  const m = mockFetch((n) => (n === 1
+    ? Promise.reject(new TypeError('fetch failed'))
+    : llmResponse([{ full_name: 'a/b', categories: ['Networking'], summary: 'ok' }])));
+
+  try {
+    const out = await classifyRepos([REPO], {
+      llmApiKey: 'k', llmBaseUrl: 'https://api.deepseek.com', llmModel: 'deepseek-flash',
+      batchSize: 10, retryBackoffMs: 10,
+    });
+    assert.equal(out.length, 1);
+    assert.equal(m.calls[1].body.messages.length, 2);
+    assert.deepEqual(m.calls[1].body.messages, m.calls[0].body.messages);
+  } finally {
+    m.restore();
+  }
+});
+
+test('connection dropped mid-body: treated as transient, no correction message', async () => {
+  // Headers arrived (ok:true) but reading the body rejects — e.g. reset
+  // mid-stream. Must resend the clean body, not append "fix your answer".
+  const dropped = {
+    ok: true,
+    text: async () => { throw new TypeError('terminated'); },
+    json: async () => { throw new TypeError('terminated'); },
+  };
+  const m = mockFetch((n) => (n === 1 ? dropped
+    : llmResponse([{ full_name: 'a/b', categories: ['Library/Utility'], summary: 'ok' }])));
+
+  try {
+    const out = await classifyRepos([REPO], {
+      llmApiKey: 'k', llmBaseUrl: 'https://api.deepseek.com', llmModel: 'deepseek-flash',
+      batchSize: 10, retryBackoffMs: 10,
+    });
+    assert.equal(out.length, 1);
+    assert.equal(m.calls[1].body.messages.length, 2);
+    assert.deepEqual(m.calls[1].body.messages, m.calls[0].body.messages);
+  } finally {
+    m.restore();
+  }
+});
+
+test('parse error: retry appends a correction message', async () => {
+  const m = mockFetch((n) => (n === 1
+    ? { ok: true, json: async () => ({ choices: [{ message: { content: 'not json' }, finish_reason: 'stop' }] }) }
+    : llmResponse([{ full_name: 'a/b', categories: ['Testing'], summary: 'ok' }])));
+
+  try {
+    const out = await classifyRepos([REPO], {
+      llmApiKey: 'k', llmBaseUrl: 'https://api.deepseek.com', llmModel: 'deepseek-flash',
+      batchSize: 10, retryBackoffMs: 10,
+    });
+    assert.equal(out.length, 1);
+    assert.equal(m.calls[1].body.messages.length, 3);
+    assert.equal(m.calls[1].body.messages[2].role, 'user');
+    assert.match(m.calls[1].body.messages[2].content, /could not be used/);
+  } finally {
+    m.restore();
+  }
+});
+
+test('thinking param only sent to DeepSeek endpoints', async () => {
+  for (const [baseUrl, hasThinking] of [
+    ['https://api.deepseek.com', true],
+    ['https://api.openai.com/v1', false],
+  ]) {
+    const m = mockFetch(() => llmResponse([{ full_name: 'a/b', categories: ['Other'], summary: 's' }]));
+    try {
+      await classifyRepos([REPO], {
+        llmApiKey: 'k', llmBaseUrl: baseUrl, llmModel: 'm',
+        batchSize: 10, retryBackoffMs: 10,
+      });
+      assert.equal('thinking' in m.calls[0].body, hasThinking, baseUrl);
+      if (hasThinking) assert.deepEqual(m.calls[0].body.thinking, { type: 'disabled' });
+    } finally {
+      m.restore();
+    }
+  }
+});
 
 test('every category has a definition and vice versa', () => {
   for (const cat of CATEGORIES) {

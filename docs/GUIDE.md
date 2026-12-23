@@ -17,7 +17,7 @@ GitHub Action（每周一定时触发 / 手动触发）
   │     后续运行：只处理增量
   │
   ├─ 3. 调用 LLM API（OpenAI 兼容格式），批量分类项目
-  │     每批 10 个项目，自动归入 28 个预定义类别之一
+  │     每批 10 个项目，自动归入 30 个预定义类别之一
   │
   ├─ 4. 将分类结果合并到 state 文件，重新生成 README.md
   │
@@ -26,7 +26,7 @@ GitHub Action（每周一定时触发 / 手动触发）
 
 ### 分类类别
 
-AI/ML · Analytics · Blockchain/Web3 · CLI Tool · Cloud/DevOps · Database · Developer Tool · Documentation · Editor/IDE · Embedded/IoT · Frontend Framework · Game Development · GIS/Mapping · Image Processing · Learning/Education · Library/Utility · Messaging/Chat · Mobile Development · Monitoring/Observability · Networking · Operating System · Package Manager · Security · Static Site Generator · Template/Boilerplate · Testing · Web Framework · Other
+AI/ML · Analytics · Blockchain/Web3 · CLI Tool · Cloud/DevOps · Content/CMS · Database · Developer Tool · Documentation · Editor/IDE · Embedded/IoT · Frontend Framework · Game Development · GIS/Mapping · Image Processing · Learning/Education · Library/Utility · Messaging/Chat · Mobile Development · Monitoring/Observability · Networking · Operating System · Package Manager · Productivity · Security · Static Site Generator · Template/Boilerplate · Testing · Web Framework · Other
 
 ## 项目结构
 
@@ -42,6 +42,9 @@ AI/ML · Analytics · Blockchain/Web3 · CLI Tool · Cloud/DevOps · Database ·
 │   └── config.js               # 配置加载（支持 .env 文件）
 ├── data/
 │   └── classifications.json    # 分类状态文件（git 跟踪）
+├── site/
+│   ├── index.html              # GitHub Pages 展示站点
+│   └── data/                   # CI 部署前生成，不入库
 ├── .env                        # 本地配置（已 gitignore）
 ├── README.md                   # 自动生成的分类结果
 └── docs/
@@ -71,10 +74,13 @@ LLM_API_KEY=sk-your-api-key
 # 其他兼容服务: 按服务商文档填写
 LLM_BASE_URL=https://api.deepseek.com
 
-# 可选：模型名称（默认 gpt-4o-mini）
-# DeepSeek:     deepseek-v4-flash
+# 必填：模型名称（代码强制要求，缺失即报错）
+# DeepSeek:     deepseek-flash
 # OpenAI:       gpt-4o-mini / gpt-4o
-LLM_MODEL=deepseek-v4-flash
+LLM_MODEL=deepseek-flash
+
+# 可选：每批送入 LLM 的项目数（默认 10；响应被截断时调小）
+BATCH_SIZE=10
 ```
 
 2. 运行：
@@ -107,7 +113,7 @@ FORCE_REFRESH=true node src/main.js
 | 名称 | 默认值 | 说明 |
 |---|---|---|
 | `GH_USERNAME` | 仓库所有者 | 要分类的 GitHub 用户名 |
-| `LLM_MODEL` | `gpt-4o-mini` | 模型名称 |
+| `LLM_MODEL` | 无（必填） | 模型名称，缺失时任务直接报错 |
 
 #### 3. 触发方式
 
@@ -125,7 +131,7 @@ LLM_BASE_URL  = https://api.deepseek.com
 
 Variables：
 ```
-LLM_MODEL     = deepseek-v4-flash
+LLM_MODEL     = deepseek-flash
 ```
 
 ## 增量机制
@@ -138,5 +144,5 @@ LLM_MODEL     = deepseek-v4-flash
 
 - `.env` 文件已被 `.gitignore` 排除，API Key 不会被提交到仓库
 - GitHub Actions 中的 Secrets 也是加密存储的，日志中不会泄露
-- 155 个项目单次分类耗时约 2 分钟，LLM 费用约 ¥0.01（DeepSeek flash）
+- 170 个项目单次全量分类耗时约 2 分钟，LLM 费用约 ¥0.01（DeepSeek flash）
 - 后续增量运行通常只有 0-5 个新项目，耗时和费用可忽略

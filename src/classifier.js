@@ -155,14 +155,17 @@ function parseResponse(text) {
 
 /**
  * Call the LLM API to classify a single batch of repos.
- * Retries once on parse failure.
+ * Retries once: same body after a backoff for transient failures
+ * (HTTP errors, timeouts), or a corrected-response request for parse errors.
  *
  * Calling convention follows the DeepSeek API docs
- * (https://api-docs.deepseek.com/zh-cn):
+ * (https://api-docs.deepseek.com/zh-cn) when talking to DeepSeek:
  * - system message carries the task/rules, user message carries the data
  *   (matches the official JSON-mode example);
  * - `thinking` must be explicitly disabled — per docs it defaults to ENABLED
- *   when neither `thinking` nor `reasoning_effort` is provided;
+ *   when neither `thinking` nor `reasoning_effort` is provided. The parameter
+ *   is DeepSeek-specific, so it is only sent to DeepSeek endpoints; other
+ *   OpenAI-compatible providers reject unknown body fields outright;
  * - `temperature` applies in non-thinking mode (range 0-2, default 1);
  * - JSON mode: invalid output is replaced with spaces (looks empty), and
  *   finish_reason "length" means the JSON was cut off mid-stream.
@@ -176,9 +179,11 @@ async function classifyBatch(repos, config) {
     ],
     temperature: 0,
     max_tokens: 4000,
-    thinking: { type: 'disabled' },
     response_format: { type: 'json_object' },
   };
+  if (/deepseek/i.test(config.llmBaseUrl)) {
+    body.thinking = { type: 'disabled' };
+  }
 
   const url = `${config.llmBaseUrl}/chat/completions`;
   const headers = {
@@ -188,18 +193,33 @@ async function classifyBatch(repos, config) {
 
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const response = await fetch(url, {
-        method: 'POST',
-        headers,
-        body: JSON.stringify(body),
-      });
+      // Fetch AND read the body inside this inner try: a connection dropped
+      // mid-body rejects text()/json() with a TypeError, which must take the
+      // transient path like any other network failure.
+      let data;
+      try {
+        const response = await fetch(url, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify(body),
+          // Without a timeout a hung endpoint stalls the job until the
+          // Actions 6-hour job limit; fail this batch and let it retry.
+          signal: AbortSignal.timeout(120_000),
+        });
 
-      if (!response.ok) {
-        const errorText = await response.text();
-        throw new Error(`LLM API error (${response.status}): ${errorText}`);
+        if (!response.ok) {
+          const errorText = await response.text();
+          throw new Error(`LLM API error (${response.status}): ${errorText}`);
+        }
+
+        data = await response.json();
+      } catch (err) {
+        // Network failure, timeout, or dropped connection: the model never
+        // produced a usable answer, so the retry must resend the same body —
+        // a "fix your last answer" follow-up would pollute the conversation.
+        err.transient = true;
+        throw err;
       }
-
-      const data = await response.json();
       const choice = data.choices?.[0];
       const content = choice?.message?.content;
 
@@ -223,13 +243,20 @@ async function classifyBatch(repos, config) {
     } catch (err) {
       if (attempt === 0) {
         console.warn(`  Classification attempt failed, retrying: ${err.message}`);
-        // Ask for a corrected full response; no assistant prefill — with
-        // JSON mode the prefill must be a valid JSON prefix, a markdown
-        // fence is not.
-        body.messages.push({
-          role: 'user',
-          content: `Your previous response could not be used (${err.message.slice(0, 200)}). Return the complete corrected JSON object now, following the schema exactly — no prose, no markdown fences.`,
-        });
+        if (err.transient) {
+          // Rate limits (429) and transient 5xx are the usual causes; an
+          // immediate resend would just hit the same limit again.
+          const delay = config.retryBackoffMs ?? 5000;
+          await new Promise((resolve) => setTimeout(resolve, delay));
+        } else {
+          // Ask for a corrected full response; no assistant prefill — with
+          // JSON mode the prefill must be a valid JSON prefix, a markdown
+          // fence is not.
+          body.messages.push({
+            role: 'user',
+            content: `Your previous response could not be used (${err.message.slice(0, 200)}). Return the complete corrected JSON object now, following the schema exactly — no prose, no markdown fences.`,
+          });
+        }
       } else {
         console.error(`  Failed to classify batch after retry: ${err.message}`);
         return [];
