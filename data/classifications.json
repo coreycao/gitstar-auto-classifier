@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T12:14:14.081Z",
+  "last_run": "2026-12-23T13:24:34.729Z",
   "total_classified": 170,
   "repos": {
     "Arindam200/awesome-ai-apps": {
@@ -7,7 +7,7 @@
         "Documentation",
         "AI/ML"
       ],
-      "summary": "Curated collection of AI projects showcasing RAG, agents, and workflows.",
+      "summary": "Curated collection of AI apps showcasing RAG, agents, and workflows.",
       "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
       "language": "Python",
       "topics": [
@@ -19,18 +19,23 @@
       ],
       "html_url": "https://github.com/Arindam200/awesome-ai-apps",
       "homepage": "https://studio1hq.com",
-      "stargazers_count": 16754,
+      "stargazers_count": 17340,
       "starred_at": "2026-05-30T07:29:29Z",
+      "pushed_at": "2026-12-22T13:00:24Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "ashishpatel26/500-AI-Agents-Projects": {
       "categories": [
         "Documentation",
         "AI/ML"
       ],
-      "summary": "Curated list of 500 AI agent use cases across industries with project links.",
+      "summary": "Curated list of 500 AI agent use cases across industries.",
       "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
       "language": "Python",
       "topics": [
@@ -39,35 +44,44 @@
       ],
       "html_url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
       "homepage": "https://ashishpatel26.github.io/500-AI-Agents-Projects/",
-      "stargazers_count": 40046,
+      "stargazers_count": 41449,
       "starred_at": "2026-05-30T07:29:24Z",
+      "pushed_at": "2026-11-24T10:35:47Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "karpathy/jobs": {
       "categories": [
-        "Analytics",
-        "Developer Tool"
+        "Analytics"
       ],
-      "summary": "Research tool for visually exploring Bureau of Labor Statistics occupational data.",
+      "summary": "Visual research tool for exploring Bureau of Labor Statistics occupational data.",
       "description": "A research tool for visually exploring Bureau of Labor Statistics Occupational Outlook Handbook data. This is not a report, a paper, or a serious economic publication — it is a development tool for exploring BLS data visually.",
       "language": "HTML",
       "topics": [],
       "html_url": "https://github.com/karpathy/jobs",
       "homepage": null,
-      "stargazers_count": 2052,
+      "stargazers_count": 2084,
       "starred_at": "2026-05-30T07:28:45Z",
+      "pushed_at": "2026-03-16T04:05:24Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "tw93/Waza": {
       "categories": [
-        "Developer Tool",
-        "AI/ML"
+        "AI/ML",
+        "Developer Tool"
       ],
-      "summary": "Engineering habit skills packaged for AI coding assistants like Claude Code and Cursor.",
+      "summary": "Engineering habits packaged as runnable skills for AI coding assistants.",
       "description": "🥷 Engineering habits you already know, turned into skills AI assistants like Claude Code, Codex and Cursor can run.",
       "language": "Python",
       "topics": [
@@ -84,33 +98,43 @@
       ],
       "html_url": "https://github.com/tw93/Waza",
       "homepage": null,
-      "stargazers_count": 7603,
+      "stargazers_count": 7761,
       "starred_at": "2026-05-30T07:26:56Z",
+      "pushed_at": "2026-12-21T12:27:30Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "yetone/native-feel-skill": {
       "categories": [
-        "Documentation",
-        "Developer Tool"
+        "AI/ML",
+        "Documentation"
       ],
-      "summary": "Agent skill guide for designing cross-platform desktop apps with native feel.",
+      "summary": "Agent skill guide for building native-feeling cross-platform desktop apps.",
       "description": "An Agent Skill for designing cross-platform desktop apps that feel native — distilled from Raycast's 2.0 deep-dive and reverse engineering of Raycast Beta.app. Eight architectural tenets, four-layer architecture, WebKit/WebView2 survival guide, 75-item ship audit.",
       "language": null,
       "topics": [],
       "html_url": "https://github.com/yetone/native-feel-skill",
       "homepage": null,
-      "stargazers_count": 1965,
+      "stargazers_count": 1989,
       "starred_at": "2026-05-15T05:22:50Z",
+      "pushed_at": "2026-05-30T15:12:34Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "marsmay/UsageBoard": {
       "categories": [
-        "Productivity",
-        "Monitoring/Observability"
+        "Monitoring/Observability",
+        "Productivity"
       ],
       "summary": "macOS menu bar app aggregating API usage quotas via plugin scripts.",
       "description": "macOS menu bar app for aggregating API usage quotas via plugin scripts",
@@ -120,16 +144,21 @@
       "homepage": null,
       "stargazers_count": 140,
       "starred_at": "2026-05-09T01:36:30Z",
+      "pushed_at": "2026-10-17T17:04:35Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "QuantumNous/new-api": {
       "categories": [
         "AI/ML",
         "Cloud/DevOps"
       ],
-      "summary": "Self-hosted LLM gateway with multi-provider APIs, routing, and cost tracking.",
+      "summary": "Self-hosted LLM gateway with OpenAI-compatible APIs, routing and cost tracking.",
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "language": "Go",
       "topics": [
@@ -147,11 +176,16 @@
       ],
       "html_url": "https://github.com/QuantumNous/new-api",
       "homepage": "https://www.newapi.ai",
-      "stargazers_count": 52078,
+      "stargazers_count": 54078,
       "starred_at": "2026-05-01T11:29:59Z",
+      "pushed_at": "2026-12-23T13:07:50Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "hanshuaikang/nezha": {
       "categories": [
@@ -172,11 +206,16 @@
       ],
       "html_url": "https://github.com/hanshuaikang/nezha",
       "homepage": "https://nezha.hanshutx.com/",
-      "stargazers_count": 1901,
+      "stargazers_count": 1903,
       "starred_at": "2026-04-24T07:08:02Z",
+      "pushed_at": "2026-09-17T15:32:45Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "foru17/neko-master": {
       "categories": [
@@ -196,11 +235,16 @@
       ],
       "html_url": "https://github.com/foru17/neko-master",
       "homepage": null,
-      "stargazers_count": 4424,
+      "stargazers_count": 4536,
       "starred_at": "2026-04-13T18:09:12Z",
+      "pushed_at": "2026-12-14T01:39:38Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "HKUDS/RAG-Anything": {
       "categories": [
@@ -215,53 +259,77 @@
       ],
       "html_url": "https://github.com/HKUDS/RAG-Anything",
       "homepage": "http://arxiv.org/abs/2510.12323",
-      "stargazers_count": 24572,
+      "stargazers_count": 25806,
       "starred_at": "2026-04-07T08:11:56Z",
+      "pushed_at": "2026-12-23T07:16:49Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "HKUDS/CLI-Anything": {
       "categories": [
-        "CLI Tool",
-        "AI/ML"
+        "AI/ML",
+        "CLI Tool"
       ],
-      "summary": "Makes software agent-native through a CLI hub.",
+      "summary": "Makes software agent-native through CLI hub tooling.",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/HKUDS/CLI-Anything",
       "homepage": "https://clianything.cc/",
-      "stargazers_count": 58949,
+      "stargazers_count": 75477,
       "starred_at": "2026-04-07T08:11:39Z",
+      "pushed_at": "2026-11-20T10:05:15Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "jackwener/OpenCLI": {
       "categories": [
-        "CLI Tool",
-        "AI/ML"
+        "AI/ML",
+        "CLI Tool"
       ],
-      "summary": "Turns websites into CLIs usable by AI agents via logged-in browser.",
-      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+      "summary": "Turns websites into CLIs and automates logged-in Chrome for AI agents.",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "topics": [
+        "agent-browser",
         "ai-agent",
         "ai-agents",
         "ai-tools",
+        "automation",
         "browser-automation",
         "browser-use",
+        "chrome-extension",
+        "claude-code",
         "cli",
-        "playwright"
+        "cursor",
+        "developer-tools",
+        "mcp",
+        "opencli",
+        "playwright",
+        "web-automation"
       ],
       "html_url": "https://github.com/jackwener/OpenCLI",
       "homepage": "https://opencli.info/",
-      "stargazers_count": 31139,
+      "stargazers_count": 33742,
       "starred_at": "2026-04-03T11:01:54Z",
+      "pushed_at": "2026-12-23T12:17:29Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "HKUDS/OpenHarness": {
       "categories": [
@@ -273,69 +341,81 @@
       "topics": [],
       "html_url": "https://github.com/HKUDS/OpenHarness",
       "homepage": null,
-      "stargazers_count": 16220,
+      "stargazers_count": 16339,
       "starred_at": "2026-04-03T02:58:31Z",
+      "pushed_at": "2026-11-23T04:28:10Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "netease-youdao/LobsterAI": {
       "categories": [
         "AI/ML",
         "Productivity"
       ],
-      "summary": "Desktop AI agent automating data analysis, docs, slides and research.",
-      "description": "Open-source, desktop-grade AI agent that gets real work done — data analysis, slides, docs, video & web research. Built on OpenClaw; runs tools on your real desktop and takes commands from your phone via WeChat, Feishu, DingTalk & Telegram.",
+      "summary": "Local-first desktop AI agent with Office editing, browser use, multi-agent, and chat integrations.",
+      "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
       "language": "TypeScript",
       "topics": [
-        "agent",
-        "ai-agent",
-        "ai-assistant",
-        "automation",
-        "autonomous-agents",
-        "chatbot",
-        "copilot",
-        "cross-platform",
-        "desktop-app",
-        "electron",
-        "llm",
-        "mcp",
-        "office-automation",
-        "openclaw",
-        "productivity",
-        "react",
-        "tyepscript"
+        "ai-agents",
+        "ai-assistants",
+        "automations",
+        "autonomous-agents-",
+        "browser-automation",
+        "computer-use",
+        "deepseek-harness",
+        "desktop-apps",
+        "dsh",
+        "llms",
+        "local-first",
+        "model-context-protocol",
+        "multi-agent",
+        "typescript"
       ],
       "html_url": "https://github.com/netease-youdao/LobsterAI",
       "homepage": "https://lobsterai.youdao.com",
-      "stargazers_count": 6193,
+      "stargazers_count": 6830,
       "starred_at": "2026-03-29T03:44:21Z",
+      "pushed_at": "2026-12-23T09:50:01Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Crosstalk-Solutions/project-nomad": {
       "categories": [
         "Learning/Education"
       ],
-      "summary": "Offline-first knowledge and education server with books, courses and local AI.",
+      "summary": "Offline-first self-hosted server bundling Wikipedia, books, courses, maps, and optional local AI.",
       "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/Crosstalk-Solutions/project-nomad",
       "homepage": "https://www.projectnomad.us",
-      "stargazers_count": 43832,
+      "stargazers_count": 46015,
       "starred_at": "2026-03-28T05:13:16Z",
+      "pushed_at": "2026-12-23T07:27:56Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "fastclaw-ai/weclaw": {
       "categories": [
         "Messaging/Chat",
         "AI/ML"
       ],
-      "summary": "Connects AI agents to WeChat via ClawBot.",
+      "summary": "Connects AI agents to WeChat through the ClawBot integration.",
       "description": "Connect to any agents with WeChat ClawBot.",
       "language": "Go",
       "topics": [
@@ -348,18 +428,23 @@
       ],
       "html_url": "https://github.com/fastclaw-ai/weclaw",
       "homepage": "https://weclaw.im",
-      "stargazers_count": 1696,
+      "stargazers_count": 1711,
       "starred_at": "2026-03-24T06:55:05Z",
+      "pushed_at": "2026-11-05T08:09:28Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "iOfficeAI/AionUi": {
       "categories": [
         "AI/ML",
-        "Developer Tool"
+        "Frontend Framework"
       ],
-      "summary": "Open-source cowork app orchestrating multiple CLI coding agents with customizable assistants.",
+      "summary": "Web UI for running and teaming up 20+ CLI coding agents around the clock.",
       "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
       "language": "TypeScript",
       "topics": [
@@ -386,11 +471,16 @@
       ],
       "html_url": "https://github.com/iOfficeAI/AionUi",
       "homepage": "https://www.aionui.com",
-      "stargazers_count": 34339,
+      "stargazers_count": 34988,
       "starred_at": "2026-03-21T02:56:33Z",
+      "pushed_at": "2026-11-05T05:31:20Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "alibaba/page-agent": {
       "categories": [
@@ -412,18 +502,23 @@
       ],
       "html_url": "https://github.com/alibaba/page-agent",
       "homepage": "https://alibaba.github.io/page-agent/",
-      "stargazers_count": 29704,
+      "stargazers_count": 29810,
       "starred_at": "2026-03-13T13:08:38Z",
+      "pushed_at": "2026-12-23T06:21:52Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "tw93/Mole": {
       "categories": [
         "CLI Tool",
         "Operating System"
       ],
-      "summary": "Fast CLI and native apps to clean and optimize Mac and Windows machines.",
+      "summary": "Fast CLI and native apps for cleaning and optimizing macOS and Windows machines.",
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "language": "Shell",
       "topics": [
@@ -450,18 +545,23 @@
       ],
       "html_url": "https://github.com/tw93/Mole",
       "homepage": "https://mole.fit",
-      "stargazers_count": 75365,
+      "stargazers_count": 78878,
       "starred_at": "2026-03-13T13:05:04Z",
+      "pushed_at": "2026-12-23T13:17:21Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Fission-AI/OpenSpec": {
       "categories": [
         "Developer Tool",
         "AI/ML"
       ],
-      "summary": "Spec-driven development workflow tooling for AI coding assistants.",
+      "summary": "Spec-driven development workflow and tooling for AI coding assistants.",
       "description": "Spec-driven development (SDD) for AI coding assistants.",
       "language": "TypeScript",
       "topics": [
@@ -478,17 +578,23 @@
       ],
       "html_url": "https://github.com/Fission-AI/OpenSpec",
       "homepage": "https://openspec.dev/",
-      "stargazers_count": 75062,
+      "stargazers_count": 77687,
       "starred_at": "2026-03-13T02:22:11Z",
+      "pushed_at": "2026-12-23T00:28:54Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "moeru-ai/airi": {
       "categories": [
-        "AI/ML"
+        "AI/ML",
+        "Game Development"
       ],
-      "summary": "Self-hosted AI companion with realtime voice chat and game playing.",
+      "summary": "Self-hosted AI companion with voice chat, Live2D/VRM avatars, and game playing.",
       "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
       "language": "TypeScript",
       "topics": [
@@ -506,19 +612,24 @@
       ],
       "html_url": "https://github.com/moeru-ai/airi",
       "homepage": "https://airi.moeru.ai/docs/",
-      "stargazers_count": 51507,
+      "stargazers_count": 52551,
       "starred_at": "2026-03-10T08:56:35Z",
+      "pushed_at": "2026-12-23T09:35:38Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "koala73/worldmonitor": {
       "categories": [
         "Analytics",
         "AI/ML"
       ],
-      "summary": "Real-time global intelligence dashboard with AI news aggregation and OSINT monitoring.",
-      "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+      "summary": "Real-time global intelligence dashboard, REST API, and MCP server for geopolitics and markets.",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -536,19 +647,24 @@
         "situation"
       ],
       "html_url": "https://github.com/koala73/worldmonitor",
-      "homepage": "https://worldmonitor.app",
-      "stargazers_count": 90819,
+      "homepage": "https://www.worldmonitor.app",
+      "stargazers_count": 96080,
       "starred_at": "2026-03-10T03:34:39Z",
+      "pushed_at": "2026-12-23T13:08:36Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "HKUDS/nanobot": {
       "categories": [
         "AI/ML",
         "Messaging/Chat"
       ],
-      "summary": "Lightweight self-hosted personal AI agent with chat and workflow automation.",
+      "summary": "Lightweight self-hosted personal AI agent with chat bot and workflow integrations.",
       "description": "Your lightweight open-source personal agent.",
       "language": "Python",
       "topics": [
@@ -575,34 +691,44 @@
       ],
       "html_url": "https://github.com/HKUDS/nanobot",
       "homepage": "https://nanobot.wiki",
-      "stargazers_count": 50147,
+      "stargazers_count": 50944,
       "starred_at": "2026-03-04T23:56:56Z",
+      "pushed_at": "2026-12-23T07:55:29Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "HKUDS/ClawWork": {
       "categories": [
         "AI/ML"
       ],
-      "summary": "OpenClaw-based AI coworker agent for automated task work.",
+      "summary": "OpenClaw-based AI coworker agent that earns money autonomously.",
       "description": "\"ClawWork: OpenClaw as Your AI Coworker - 💰 $15K earned in 11 Hours\"",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/HKUDS/ClawWork",
       "homepage": null,
-      "stargazers_count": 8571,
+      "stargazers_count": 8569,
       "starred_at": "2026-03-04T07:12:30Z",
+      "pushed_at": "2026-03-03T15:32:37Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "microfeed/microfeed": {
       "categories": [
         "Content/CMS",
         "Cloud/DevOps"
       ],
-      "summary": "Agentic self-hosted CMS on Cloudflare for podcasts, blogs, and media.",
+      "summary": "Self-hosted agentic CMS on Cloudflare for podcasts, blogs, and media.",
       "description": "an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, videos, documents, and curated urls.",
       "language": "TypeScript",
       "topics": [
@@ -616,23 +742,31 @@
         "cloudflare-zero-trust",
         "cms",
         "headless-cms",
+        "mcp",
+        "mcp-server",
         "podcast-host",
-        "serverless"
+        "serverless",
+        "webmcp"
       ],
       "html_url": "https://github.com/microfeed/microfeed",
       "homepage": "https://www.microfeed.org/",
-      "stargazers_count": 4139,
+      "stargazers_count": 4161,
       "starred_at": "2026-01-10T04:42:36Z",
+      "pushed_at": "2026-12-22T19:37:55Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "android/androidify": {
       "categories": [
         "Mobile Development",
         "AI/ML"
       ],
-      "summary": "Sample Android app showcasing Jetpack Compose and Gemini integration.",
+      "summary": "Android sample app using Jetpack Compose, Firebase, and Gemini.",
       "description": "Sample app for Androidify",
       "language": "Kotlin",
       "topics": [
@@ -645,18 +779,23 @@
       ],
       "html_url": "https://github.com/android/androidify",
       "homepage": "https://play.google.com/store/apps/details?id=com.android.developers.androidify",
-      "stargazers_count": 2002,
+      "stargazers_count": 2015,
       "starred_at": "2026-01-08T03:04:19Z",
+      "pushed_at": "2026-12-20T21:15:32Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "farion1231/cc-switch": {
       "categories": [
         "Developer Tool",
         "AI/ML"
       ],
-      "summary": "Cross-platform desktop assistant for managing AI coding providers like Claude Code and Codex.",
+      "summary": "Cross-platform desktop assistant for managing AI coding tool providers.",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
       "topics": [
@@ -682,11 +821,16 @@
       ],
       "html_url": "https://github.com/farion1231/cc-switch",
       "homepage": "https://ccswitch.io",
-      "stargazers_count": 155137,
+      "stargazers_count": 163466,
       "starred_at": "2026-01-07T12:28:24Z",
+      "pushed_at": "2026-12-23T13:20:07Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "adityatelange/hugo-PaperMod": {
       "categories": [
@@ -715,52 +859,67 @@
       ],
       "html_url": "https://github.com/adityatelange/hugo-PaperMod",
       "homepage": "https://adityatelange.github.io/hugo-PaperMod/",
-      "stargazers_count": 14044,
+      "stargazers_count": 14100,
       "starred_at": "2025-12-30T01:22:17Z",
+      "pushed_at": "2026-12-20T13:46:25Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "TangSY/edge-next-starter": {
       "categories": [
         "Template/Boilerplate",
-        "Web Framework"
+        "Cloud/DevOps"
       ],
-      "summary": "Out-of-the-box Next.js and Cloudflare full-stack starter with D1, R2, KV and CI/CD.",
+      "summary": "Next.js plus Cloudflare full-stack starter with D1, R2, KV, and CI/CD.",
       "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/TangSY/edge-next-starter",
       "homepage": "https://cloudflare-worker-template-prod.t-ac5.workers.dev",
-      "stargazers_count": 475,
+      "stargazers_count": 477,
       "starred_at": "2025-12-27T08:50:30Z",
+      "pushed_at": "2026-02-27T05:58:32Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "idootop/MigicCube": {
       "categories": [
         "Embedded/IoT",
         "AI/ML"
       ],
-      "summary": "Solves a Rubik's Cube in 20 moves using Xiaomi AI glasses.",
+      "summary": "Solves Rubik's Cube in 20 moves using Xiaomi AI glasses.",
       "description": "👓 Solve Rubik's Cube in 20 moves using Xiaomi AI Glasses. 用小米 AI 眼镜在 20 步内还原魔方。",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/idootop/MigicCube",
       "homepage": "https://idootop.github.io/MigicCube",
-      "stargazers_count": 89,
+      "stargazers_count": 91,
       "starred_at": "2025-12-13T08:30:07Z",
+      "pushed_at": "2025-12-09T04:13:33Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "YouMind-OpenLab/awesome-nano-banana-pro-prompts": {
       "categories": [
         "Documentation",
         "AI/ML"
       ],
-      "summary": "Curated library of 10,000+ Nano Banana Pro image generation prompts in 16 languages.",
+      "summary": "Curated library of 10,000+ Gemini image generation prompts.",
       "description": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
       "language": "TypeScript",
       "topics": [
@@ -783,17 +942,22 @@
       ],
       "html_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
       "homepage": "https://youmind.com/nano-banana-pro-prompts",
-      "stargazers_count": 13803,
+      "stargazers_count": 14142,
       "starred_at": "2025-11-30T00:54:02Z",
+      "pushed_at": "2026-11-28T16:02:30Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "modelscope/FunASR": {
       "categories": [
         "AI/ML"
       ],
-      "summary": "Open-source speech recognition toolkit for training, streaming ASR, VAD and diarization.",
+      "summary": "Open-source speech recognition toolkit for training, inference, and serving.",
       "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
       "language": "Python",
       "topics": [
@@ -819,19 +983,24 @@
         "whisper-alternative"
       ],
       "html_url": "https://github.com/modelscope/FunASR",
-      "homepage": "www.funasr.com",
-      "stargazers_count": 21058,
+      "homepage": "https://www.funasr.com/",
+      "stargazers_count": 21381,
       "starred_at": "2025-11-29T02:59:45Z",
+      "pushed_at": "2026-12-23T04:55:45Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "volcengine/MineContext": {
       "categories": [
         "AI/ML",
         "Productivity"
       ],
-      "summary": "Proactive context-aware AI partner combining context engineering with memory and RAG.",
+      "summary": "Proactive context-aware AI assistant with RAG, memory, and vision-language models.",
       "description": "MineContext is your proactive context-aware AI partner（Context-Engineering+ChatGPT Pulse）",
       "language": "Python",
       "topics": [
@@ -852,16 +1021,21 @@
       ],
       "html_url": "https://github.com/volcengine/MineContext",
       "homepage": null,
-      "stargazers_count": 5551,
+      "stargazers_count": 5569,
       "starred_at": "2025-11-18T07:04:30Z",
+      "pushed_at": "2026-05-07T13:23:05Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "reorx/Share-to-ChatGPT-Shortcut": {
       "categories": [
-        "Productivity",
-        "AI/ML"
+        "AI/ML",
+        "Productivity"
       ],
       "summary": "Apple Shortcut for sharing text to ChatGPT with personalized prompts.",
       "description": "An Apple Shortcut for sharing text to ChatGPT using personalized prompts",
@@ -869,14 +1043,20 @@
       "topics": [],
       "html_url": "https://github.com/reorx/Share-to-ChatGPT-Shortcut",
       "homepage": null,
-      "stargazers_count": 335,
+      "stargazers_count": 333,
       "starred_at": "2025-11-11T07:32:47Z",
+      "pushed_at": "2023-04-06T05:58:02Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2023-04-06 (3.7y)"
     },
     "glink25/Cent": {
       "categories": [
+        "Web Framework",
         "Productivity"
       ],
       "summary": "Free open-source collaborative accounting web app with PWA support.",
@@ -888,16 +1068,21 @@
       ],
       "html_url": "https://github.com/glink25/Cent",
       "homepage": "https://cent.linkai.work/",
-      "stargazers_count": 1266,
+      "stargazers_count": 1312,
       "starred_at": "2025-10-24T09:46:45Z",
+      "pushed_at": "2026-12-15T03:54:41Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "PicoTrex/Awesome-Nano-Banana-images": {
       "categories": [
         "Documentation",
-        "AI/ML"
+        "Image Processing"
       ],
       "summary": "Curated collection of creative Nano Banana image generation examples and dataset.",
       "description": "A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌, Gemini-2.5-flash-image based model. We also release Nano-consistent-150K openly to support the community's development of image generation and unified models(click to website to see our blog)",
@@ -909,27 +1094,37 @@
       ],
       "html_url": "https://github.com/PicoTrex/Awesome-Nano-Banana-images",
       "homepage": "https://picotrex.github.io/Awesome-Nano-Banana-images/",
-      "stargazers_count": 24076,
+      "stargazers_count": 24298,
       "starred_at": "2025-09-29T11:20:05Z",
+      "pushed_at": "2026-09-03T10:48:55Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Gar-b-age/CookLikeHOC": {
       "categories": [
-        "Documentation"
+        "Other"
       ],
-      "summary": "Community-organized recipe reference based on a restaurant's dish sourcing report.",
+      "summary": "Community recipe compilation based on a restaurant's ingredient sourcing report.",
       "description": "🥢像老乡鸡🐔那样做饭。已添加2026年发布的《老乡鸡菜品溯源报告 2.0中新出现的菜品。主要部分于2024年完工，非老乡鸡官方仓库。文字来自《老乡鸡菜品溯源报告》，并做归纳、编辑与整理。CookLikeHOC.",
       "language": "JavaScript",
       "topics": [],
       "html_url": "https://github.com/Gar-b-age/CookLikeHOC",
       "homepage": "https://cooklikehoc.soilzhu.su",
-      "stargazers_count": 24886,
+      "stargazers_count": 24946,
       "starred_at": "2025-09-21T01:30:12Z",
+      "pushed_at": "2026-10-03T04:21:47Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "ghuntley/how-to-build-a-coding-agent": {
       "categories": [
@@ -948,17 +1143,23 @@
       ],
       "html_url": "https://github.com/ghuntley/how-to-build-a-coding-agent",
       "homepage": "https://ghuntley.com/agent/",
-      "stargazers_count": 5926,
+      "stargazers_count": 5967,
       "starred_at": "2025-08-26T14:22:17Z",
+      "pushed_at": "2026-12-20T04:11:58Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "plait-board/drawnix": {
       "categories": [
-        "Productivity"
+        "Productivity",
+        "Frontend Framework"
       ],
-      "summary": "Open-source all-in-one whiteboard with mind maps, flowcharts and freehand drawing.",
+      "summary": "Open-source all-in-one whiteboard with mind maps, flowcharts, and freehand drawing.",
       "description": "开源白板工具（SaaS），一体化白板，包含思维导图、流程图、自由画等。All in one open-source whiteboard tool with mind, flowchart, freehand and etc.",
       "language": "TypeScript",
       "topics": [
@@ -973,17 +1174,23 @@
       ],
       "html_url": "https://github.com/plait-board/drawnix",
       "homepage": "https://drawnix.com",
-      "stargazers_count": 15078,
+      "stargazers_count": 15195,
       "starred_at": "2025-08-25T10:45:56Z",
+      "pushed_at": "2026-12-09T08:48:51Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "tinyauthapp/tinyauth": {
       "categories": [
-        "Security"
+        "Security",
+        "Networking"
       ],
-      "summary": "Tiny self-hosted OpenID authentication and authorization server with SSO and 2FA.",
+      "summary": "Tiny OpenID-certified authentication server with SSO, 2FA, and proxy middleware.",
       "description": "The tiniest OpenID Certified™ authorization and authentication server you have ever seen.",
       "language": "Go",
       "topics": [
@@ -1002,17 +1209,23 @@
       ],
       "html_url": "https://github.com/tinyauthapp/tinyauth",
       "homepage": "https://tinyauth.app",
-      "stargazers_count": 8512,
+      "stargazers_count": 8628,
       "starred_at": "2025-08-11T08:03:16Z",
+      "pushed_at": "2026-12-23T08:13:07Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Tencent/WeKnora": {
       "categories": [
-        "AI/ML"
+        "AI/ML",
+        "Database"
       ],
-      "summary": "LLM knowledge platform turning documents into RAG, reasoning agents and a wiki.",
+      "summary": "LLM knowledge platform turning documents into RAG, agents, and self-maintaining wiki.",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "topics": [
@@ -1039,18 +1252,23 @@
       ],
       "html_url": "https://github.com/Tencent/WeKnora",
       "homepage": "https://weknora.weixin.qq.com",
-      "stargazers_count": 37641,
+      "stargazers_count": 39905,
       "starred_at": "2025-08-10T03:59:36Z",
+      "pushed_at": "2026-12-23T09:26:27Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "dyad-sh/dyad": {
       "categories": [
         "AI/ML",
         "Developer Tool"
       ],
-      "summary": "Local open-source AI app builder for generating full-stack applications.",
+      "summary": "Local open-source AI app builder, alternative to v0, Lovable, and Bolt.",
       "description": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!",
       "language": "TypeScript",
       "topics": [
@@ -1076,18 +1294,23 @@
       ],
       "html_url": "https://github.com/dyad-sh/dyad",
       "homepage": "https://dyad.sh",
-      "stargazers_count": 22316,
+      "stargazers_count": 22666,
       "starred_at": "2025-08-04T11:18:48Z",
+      "pushed_at": "2026-12-20T18:05:17Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "dengyin2000/dynamic_widget": {
       "categories": [
-        "Mobile Development",
-        "Library/Utility"
+        "Frontend Framework",
+        "Mobile Development"
       ],
-      "summary": "Backend-driven UI toolkit that builds dynamic Flutter UIs from JSON.",
+      "summary": "Flutter toolkit for building backend-driven dynamic UI from JSON widget definitions.",
       "description": "A Backend-Driven UI toolkit, build your dynamic UI with json, and the json format is very similar with flutter widget code.",
       "language": "Dart",
       "topics": [
@@ -1098,18 +1321,23 @@
       ],
       "html_url": "https://github.com/dengyin2000/dynamic_widget",
       "homepage": null,
-      "stargazers_count": 1652,
+      "stargazers_count": 1647,
       "starred_at": "2025-08-03T13:44:20Z",
+      "pushed_at": "2025-06-25T12:35:01Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "cortinico/kotlin-android-template": {
       "categories": [
         "Template/Boilerplate",
         "Mobile Development"
       ],
-      "summary": "Android Kotlin starter template with CI, linting and Gradle Kotlin DSL.",
+      "summary": "Android Kotlin project template with Gradle DSL, ktlint, Detekt and GitHub Actions.",
       "description": "Android + Kotlin + Github Actions + ktlint + Detekt + Gradle Kotlin DSL + buildSrc = ❤️",
       "language": "Kotlin",
       "topics": [
@@ -1137,16 +1365,21 @@
       "homepage": null,
       "stargazers_count": 1918,
       "starred_at": "2025-08-03T12:13:10Z",
+      "pushed_at": "2026-12-18T21:11:33Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "wshobson/agents": {
       "categories": [
         "AI/ML",
         "Developer Tool"
       ],
-      "summary": "Markdown-defined plugins, agents and skills for multiple AI coding tools.",
+      "summary": "Markdown-defined agents, skills and commands for multiple AI coding assistants.",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
       "topics": [
@@ -1173,11 +1406,16 @@
       ],
       "html_url": "https://github.com/wshobson/agents",
       "homepage": "https://sethhobson.com",
-      "stargazers_count": 42604,
+      "stargazers_count": 44056,
       "starred_at": "2025-08-01T01:47:48Z",
+      "pushed_at": "2026-12-23T13:22:05Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "KrishKrosh/TrackWeight": {
       "categories": [
@@ -1189,18 +1427,22 @@
       "topics": [],
       "html_url": "https://github.com/KrishKrosh/TrackWeight",
       "homepage": null,
-      "stargazers_count": 9213,
+      "stargazers_count": 9230,
       "starred_at": "2025-07-26T09:31:48Z",
+      "pushed_at": "2025-07-27T02:34:55Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "shanleiguang/vRain": {
       "categories": [
-        "Content/CMS",
-        "Image Processing"
+        "Other"
       ],
-      "summary": "Perl tool that generates vertical-layout Chinese ancient-style eBooks as PDFs.",
+      "summary": "Perl tool generating vertical-layout Chinese ancient-style eBooks as PDFs.",
       "description": "中文古籍刻本風格直排電子書製作工具 Chinese Ancient eBooks Generator",
       "language": "Perl",
       "topics": [
@@ -1216,11 +1458,16 @@
       ],
       "html_url": "https://github.com/shanleiguang/vRain",
       "homepage": null,
-      "stargazers_count": 1696,
+      "stargazers_count": 1709,
       "starred_at": "2025-07-26T09:27:27Z",
+      "pushed_at": "2026-06-14T13:24:35Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "cursor-project/prompt-manager": {
       "categories": [
@@ -1235,26 +1482,35 @@
       "homepage": null,
       "stargazers_count": 245,
       "starred_at": "2025-07-26T09:26:37Z",
+      "pushed_at": "2026-03-28T08:14:05Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "littlebyteorg/appledb": {
       "categories": [
-        "Database",
-        "Library/Utility"
+        "Database"
       ],
-      "summary": "Python database library, likely for Apple platform data access.",
+      "summary": "Python database project with no description provided.",
       "description": "",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/littlebyteorg/appledb",
       "homepage": null,
-      "stargazers_count": 626,
+      "stargazers_count": 648,
       "starred_at": "2025-07-13T09:09:11Z",
+      "pushed_at": "2026-12-23T10:41:56Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "hanshuaikang/AI-Media2Doc": {
       "categories": [
@@ -1277,18 +1533,23 @@
       ],
       "html_url": "https://github.com/hanshuaikang/AI-Media2Doc",
       "homepage": null,
-      "stargazers_count": 4096,
+      "stargazers_count": 4128,
       "starred_at": "2025-07-10T13:39:03Z",
+      "pushed_at": "2026-02-05T15:34:45Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "JetBrains/koog": {
       "categories": [
         "AI/ML",
         "Library/Utility"
       ],
-      "summary": "JVM framework for building predictable, fault-tolerant AI agents across platforms.",
+      "summary": "JVM framework for building fault-tolerant, enterprise-ready AI agents across platforms.",
       "description": "Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems",
       "language": "Kotlin",
       "topics": [
@@ -1315,18 +1576,23 @@
       ],
       "html_url": "https://github.com/JetBrains/koog",
       "homepage": "https://docs.koog.ai",
-      "stargazers_count": 4663,
+      "stargazers_count": 4699,
       "starred_at": "2025-07-10T02:16:03Z",
+      "pushed_at": "2026-12-23T12:56:04Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "elizaOS/eliza": {
       "categories": [
         "AI/ML",
         "Messaging/Chat"
       ],
-      "summary": "Open source agentic operating system framework with chat and plugin integrations.",
+      "summary": "Open source agentic operating system with plugins for chat platforms and crypto.",
       "description": "Open source agentic operating system",
       "language": "TypeScript",
       "topics": [
@@ -1348,16 +1614,21 @@
       ],
       "html_url": "https://github.com/elizaOS/eliza",
       "homepage": "https://elizaresearch.ai/",
-      "stargazers_count": 19892,
+      "stargazers_count": 20007,
       "starred_at": "2025-07-09T13:22:32Z",
+      "pushed_at": "2026-12-23T12:59:53Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "vladimirlogachov/MoviesPot": {
       "categories": [
         "Mobile Development",
-        "Frontend Framework"
+        "Template/Boilerplate"
       ],
       "summary": "Kotlin Compose Multiplatform movie discovery app for Android and iOS.",
       "description": "Movie Explorer: Kotlin and Compose multiplatform project for discovering movies with ease. Features Jetpack Navigation, Paging library integration, adaptive icons and a Material3-based UI that supports dynamic theme.",
@@ -1373,11 +1644,16 @@
       ],
       "html_url": "https://github.com/vladimirlogachov/MoviesPot",
       "homepage": null,
-      "stargazers_count": 180,
+      "stargazers_count": 179,
       "starred_at": "2025-07-07T03:52:58Z",
+      "pushed_at": "2026-12-10T23:15:12Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "bytedance/trae-agent": {
       "categories": [
@@ -1394,16 +1670,21 @@
       ],
       "html_url": "https://github.com/bytedance/trae-agent",
       "homepage": "https://www.trae.ai/",
-      "stargazers_count": 12205,
+      "stargazers_count": 12262,
       "starred_at": "2025-07-07T02:50:30Z",
+      "pushed_at": "2026-02-05T11:21:00Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "langchain-ai/agents-from-scratch": {
       "categories": [
-        "Learning/Education",
-        "AI/ML"
+        "AI/ML",
+        "Learning/Education"
       ],
       "summary": "Tutorial building an email assistant agent with memory and human-in-the-loop.",
       "description": "Build an email assistant with human-in-the-loop and memory",
@@ -1414,35 +1695,44 @@
       ],
       "html_url": "https://github.com/langchain-ai/agents-from-scratch",
       "homepage": "https://academy.langchain.com/courses/ambient-agents",
-      "stargazers_count": 2459,
+      "stargazers_count": 2477,
       "starred_at": "2025-07-06T10:05:02Z",
+      "pushed_at": "2026-12-17T17:04:31Z",
       "fork": false,
-      "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "archived": true,
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "openai/openai-cs-agents-demo": {
       "categories": [
-        "AI/ML",
-        "Template/Boilerplate"
+        "AI/ML"
       ],
-      "summary": "Demo customer service use case built with the OpenAI Agents SDK.",
+      "summary": "Customer service demo implemented with the OpenAI Agents SDK.",
       "description": "Demo of a customer service use case implemented with the OpenAI Agents SDK",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/openai/openai-cs-agents-demo",
       "homepage": null,
-      "stargazers_count": 6615,
+      "stargazers_count": 6643,
       "starred_at": "2025-06-24T01:37:04Z",
+      "pushed_at": "2026-12-22T21:34:54Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "chaitin/PandaWiki": {
       "categories": [
         "Content/CMS",
         "AI/ML"
       ],
-      "summary": "AI-powered open-source knowledge base for building docs, FAQs and blogs with LLM Q&A.",
+      "summary": "AI-driven self-hosted knowledge base for docs, FAQs and blogs.",
       "description": "PandaWiki 是一款 AI 大模型驱动的开源知识库搭建系统，帮助你快速构建智能化的 产品文档、技术文档、FAQ、博客系统，借助大模型的力量为你提供 AI 创作、AI 问答、AI 搜索等能力。",
       "language": "TypeScript",
       "topics": [
@@ -1458,18 +1748,23 @@
       ],
       "html_url": "https://github.com/chaitin/PandaWiki",
       "homepage": "https://pandawiki.docs.baizhi.cloud/",
-      "stargazers_count": 10508,
+      "stargazers_count": 10699,
       "starred_at": "2025-06-13T08:24:51Z",
+      "pushed_at": "2026-12-15T10:12:11Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "jamez-bondos/awesome-gpt4o-images": {
       "categories": [
         "Documentation",
         "Image Processing"
       ],
-      "summary": "Curated awesome-list of GPT-4o and gpt-image-1 generated images and prompts.",
+      "summary": "Curated collection of GPT-4o generated images and prompts.",
       "description": "Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabilities.",
       "language": "JavaScript",
       "topics": [
@@ -1491,18 +1786,23 @@
       ],
       "html_url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
       "homepage": "https://animeai.online/gallery",
-      "stargazers_count": 8168,
+      "stargazers_count": 8190,
       "starred_at": "2025-06-12T07:34:33Z",
+      "pushed_at": "2025-05-26T02:32:13Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "google-gemini/gemini-fullstack-langgraph-quickstart": {
       "categories": [
         "AI/ML",
         "Template/Boilerplate"
       ],
-      "summary": "Quickstart template for building fullstack agents with Gemini 2.5 and LangGraph.",
+      "summary": "Quickstart for building fullstack agents with Gemini and LangGraph.",
       "description": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
       "language": "Jupyter Notebook",
       "topics": [
@@ -1511,35 +1811,45 @@
       ],
       "html_url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart",
       "homepage": "https://ai.google.dev/gemini-api/docs/google-search",
-      "stargazers_count": 18370,
+      "stargazers_count": 18435,
       "starred_at": "2025-06-10T06:13:24Z",
+      "pushed_at": "2026-06-14T05:25:52Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "google-ai-edge/gallery": {
       "categories": [
         "AI/ML",
         "Mobile Development"
       ],
-      "summary": "Android gallery app showcasing on-device ML and GenAI model use cases.",
+      "summary": "Gallery showcasing on-device ML and GenAI use cases locally.",
       "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
       "language": "Kotlin",
       "topics": [],
       "html_url": "https://github.com/google-ai-edge/gallery",
       "homepage": null,
-      "stargazers_count": 25319,
+      "stargazers_count": 25867,
       "starred_at": "2025-05-31T03:30:15Z",
+      "pushed_at": "2026-12-18T01:42:27Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "alexstyl/compose-tinder-card": {
       "categories": [
         "Library/Utility",
         "Mobile Development"
       ],
-      "summary": "Jetpack Compose modifier enabling Tinder-like swipe card gestures on Android.",
+      "summary": "Jetpack Compose modifier enabling Tinder-like card swipe gestures.",
       "description": "A Jetpack Compose Modifier that enables Tinder-like card gestures.",
       "language": "Kotlin",
       "topics": [
@@ -1553,16 +1863,21 @@
       "homepage": null,
       "stargazers_count": 188,
       "starred_at": "2025-05-29T05:28:51Z",
+      "pushed_at": "2024-06-26T16:56:02Z",
       "fork": false,
       "archived": true,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-06-26 (2.5y)"
     },
     "labring/FastGPT": {
       "categories": [
         "AI/ML",
         "Web Framework"
       ],
-      "summary": "LLM knowledge-base platform with RAG retrieval and visual AI workflow orchestration.",
+      "summary": "LLM knowledge platform with RAG retrieval and visual workflow orchestration.",
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
       "language": "TypeScript",
       "topics": [
@@ -1578,19 +1893,24 @@
         "workflow"
       ],
       "html_url": "https://github.com/labring/FastGPT",
-      "homepage": "https://fastgpt.io",
-      "stargazers_count": 30050,
+      "homepage": "https://fastgpt.cn",
+      "stargazers_count": 30222,
       "starred_at": "2025-05-26T00:54:07Z",
+      "pushed_at": "2026-12-23T12:56:20Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "hushenghao/AndroidEasterEggs": {
       "categories": [
         "Mobile Development",
         "Learning/Education"
       ],
-      "summary": "Collection of Android Easter egg implementations built with Jetpack Compose.",
+      "summary": "Kotlin collection of Android Easter egg implementations using Jetpack Compose and Material You.",
       "description": "Android Easter Egg Collections",
       "language": "Kotlin",
       "topics": [
@@ -1606,18 +1926,23 @@
       ],
       "html_url": "https://github.com/hushenghao/AndroidEasterEggs",
       "homepage": "https://hushenghao.github.io/AndroidEasterEggs/",
-      "stargazers_count": 1329,
+      "stargazers_count": 1376,
       "starred_at": "2025-05-23T07:22:50Z",
+      "pushed_at": "2026-12-21T01:31:48Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "kivy/python-for-android": {
       "categories": [
         "Mobile Development",
         "Developer Tool"
       ],
-      "summary": "Toolchain that packages Python applications into Android APKs.",
+      "summary": "Packages Python applications into Android APKs for Kivy-based mobile apps.",
       "description": "Turn your Python application into an Android APK",
       "language": "Python",
       "topics": [
@@ -1629,15 +1954,21 @@
       ],
       "html_url": "https://github.com/kivy/python-for-android",
       "homepage": "https://python-for-android.readthedocs.io",
-      "stargazers_count": 8949,
+      "stargazers_count": 8958,
       "starred_at": "2025-05-22T16:45:15Z",
+      "pushed_at": "2026-12-21T15:13:50Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "jihe520/MathModelAgent": {
       "categories": [
-        "AI/ML"
+        "AI/ML",
+        "Learning/Education"
       ],
       "summary": "LLM agent that automates mathematical modeling and generates submission-ready papers.",
       "description": "🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.",
@@ -1650,41 +1981,66 @@
       ],
       "html_url": "https://github.com/jihe520/MathModelAgent",
       "homepage": "https://mathmodel.top/home",
-      "stargazers_count": 6348,
+      "stargazers_count": 6506,
       "starred_at": "2025-05-16T10:36:28Z",
+      "pushed_at": "2026-12-10T12:11:14Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "droidrun/mobilerun": {
       "categories": [
-        "AI/ML",
-        "Mobile Development"
+        "Mobile Development",
+        "Testing"
       ],
-      "summary": "LLM-agnostic mobile agent automating Android devices via natural language commands.",
-      "description": "Automate your mobile devices with natural language commands - an LLM agnostic mobile Agent 🤖",
+      "summary": "Python framework and CLI for automating Android and iOS devices and tests.",
+      "description": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and phone benchmarks, and let AI agents control phones. 🤖",
       "language": "Python",
       "topics": [
-        "ai-agents",
+        "agent-testing",
+        "ai",
+        "ai-agent",
+        "ai-framework",
         "android",
         "android-automation",
-        "hacktoberfest",
-        "mobile-automation"
+        "benchmarking-framework",
+        "ios",
+        "ios-automation",
+        "mcp",
+        "mobile",
+        "mobile-agent",
+        "mobile-agent-framework",
+        "mobile-automation",
+        "mobile-testing",
+        "mobile-use",
+        "mobile-use-agent",
+        "phone",
+        "phone-automation",
+        "phone-testing"
       ],
       "html_url": "https://github.com/droidrun/mobilerun",
       "homepage": "https://mobilerun.ai/framework",
-      "stargazers_count": 10059,
+      "stargazers_count": 10466,
       "starred_at": "2025-05-16T10:35:43Z",
+      "pushed_at": "2026-12-22T16:09:31Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "huggingface/agents-course": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "Hugging Face course teaching AI agents with LangChain, LlamaIndex and smolagents.",
+      "summary": "Hugging Face course teaching AI agent development with popular frameworks.",
       "description": "This repository contains the Hugging Face Agents Course. ",
       "language": "MDX",
       "topics": [
@@ -1698,18 +2054,23 @@
       ],
       "html_url": "https://github.com/huggingface/agents-course",
       "homepage": null,
-      "stargazers_count": 35085,
+      "stargazers_count": 37033,
       "starred_at": "2025-05-15T01:07:36Z",
+      "pushed_at": "2026-12-01T00:56:11Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "harry0703/MoneyPrinterTurbo": {
       "categories": [
         "AI/ML",
         "Image Processing"
       ],
-      "summary": "AI workflow that generates HD short videos from a topic or keyword.",
+      "summary": "AI workflow generating HD short videos from topics with subtitles and TTS.",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "language": "Python",
       "topics": [
@@ -1730,18 +2091,23 @@
       ],
       "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "homepage": null,
-      "stargazers_count": 144137,
+      "stargazers_count": 150468,
       "starred_at": "2025-05-11T07:24:16Z",
+      "pushed_at": "2026-12-23T12:02:06Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "fethij/Rijksmuseum": {
       "categories": [
         "Mobile Development",
         "Frontend Framework"
       ],
-      "summary": "Kotlin Multiplatform sample app showcasing Rijksmuseum art across Android, iOS, desktop and web.",
+      "summary": "Kotlin Multiplatform sample app showcasing Rijksmuseum collection across platforms.",
       "description": "Delve into the rich collection of masterpieces.",
       "language": "Kotlin",
       "topics": [
@@ -1764,61 +2130,71 @@
       ],
       "html_url": "https://github.com/fethij/Rijksmuseum",
       "homepage": "https://fethij.github.io/Rijksmuseum/",
-      "stargazers_count": 438,
+      "stargazers_count": 441,
       "starred_at": "2025-04-30T03:25:00Z",
+      "pushed_at": "2026-12-19T01:28:49Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "web-infra-dev/midscene": {
       "categories": [
         "Testing",
         "AI/ML"
       ],
-      "summary": "Natural-language E2E testing and GUI agent automation for browser and phone interfaces.",
-      "description": "See interfaces like a human. E2E testing in natural language.",
+      "summary": "Natural-language E2E testing framework using GUI agents to drive interfaces.",
+      "description": "Use the UI like a user. E2E testing in natural language.",
       "language": "TypeScript",
       "topics": [
-        "browser-use",
-        "computer-use",
         "e2e-testing",
-        "gpt-operator",
         "gui-agent",
-        "javascript",
-        "phone-use",
-        "testing"
+        "javascript"
       ],
       "html_url": "https://github.com/web-infra-dev/midscene",
       "homepage": "https://midscenejs.com",
-      "stargazers_count": 15629,
+      "stargazers_count": 16052,
       "starred_at": "2025-04-25T09:16:14Z",
+      "pushed_at": "2026-12-23T11:31:52Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "dontriskit/awesome-ai-system-prompts": {
       "categories": [
         "Documentation",
         "AI/ML"
       ],
-      "summary": "Curated collection of system prompts from popular AI tools for agent builders.",
+      "summary": "Curated collection of system prompts from popular AI tools and agents.",
       "description": "🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI. ",
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/dontriskit/awesome-ai-system-prompts",
       "homepage": null,
-      "stargazers_count": 6294,
+      "stargazers_count": 6344,
       "starred_at": "2025-04-22T15:05:45Z",
+      "pushed_at": "2026-09-29T20:38:31Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "x1xhlol/system-prompts-and-models-of-ai-tools": {
       "categories": [
         "Documentation",
         "AI/ML"
       ],
-      "summary": "Collection of leaked system prompts, internal tools and models from AI coding tools.",
+      "summary": "Leaked system prompts and internal models from many AI coding tools.",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "language": null,
       "topics": [
@@ -1845,18 +2221,22 @@
       ],
       "html_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "homepage": null,
-      "stargazers_count": 144725,
+      "stargazers_count": 145267,
       "starred_at": "2025-04-21T04:53:21Z",
+      "pushed_at": "2026-10-12T15:19:01Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "terrakok/kmp-awesome": {
       "categories": [
-        "Documentation",
-        "Mobile Development"
+        "Documentation"
       ],
-      "summary": "Awesome list curating Kotlin Multiplatform libraries, tools and resources.",
+      "summary": "Curated awesome list of Kotlin Multiplatform libraries, tools, and resources.",
       "description": "An awesome list that curates the best Kotlin Multiplatform libraries, tools and more. ",
       "language": null,
       "topics": [
@@ -1875,18 +2255,23 @@
       ],
       "html_url": "https://github.com/terrakok/kmp-awesome",
       "homepage": null,
-      "stargazers_count": 5914,
+      "stargazers_count": 5924,
       "starred_at": "2025-04-19T07:57:15Z",
+      "pushed_at": "2026-12-15T12:48:10Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "joreilly/PeopleInSpace": {
       "categories": [
         "Mobile Development",
-        "Template/Boilerplate"
+        "Learning/Education"
       ],
-      "summary": "Kotlin Multiplatform sample with Compose, SwiftUI clients and Ktor backend.",
+      "summary": "Kotlin Multiplatform sample app with Compose, SwiftUI, and Ktor clients.",
       "description": "Kotlin Multiplatform sample with SwiftUI, Jetpack Compose, Compose for Wear, Compose for Desktop, and Compose for Web clients along with Ktor backend.",
       "language": "Kotlin",
       "topics": [
@@ -1912,16 +2297,21 @@
       ],
       "html_url": "https://github.com/joreilly/PeopleInSpace",
       "homepage": null,
-      "stargazers_count": 3441,
+      "stargazers_count": 3449,
       "starred_at": "2025-04-15T06:26:35Z",
+      "pushed_at": "2026-12-18T10:45:53Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Kotlin/Kotlin-AI-Examples": {
       "categories": [
-        "Learning/Education",
-        "AI/ML"
+        "AI/ML",
+        "Learning/Education"
       ],
       "summary": "Kotlin examples and notebooks for AI frameworks like Spring AI and LangChain4j.",
       "description": "A collection of Kotlin-based examples featuring AI frameworks such as Spring AI, LangChain4j, and more — complete with Kotlin notebooks for hands-on learning.",
@@ -1938,18 +2328,23 @@
       ],
       "html_url": "https://github.com/Kotlin/Kotlin-AI-Examples",
       "homepage": null,
-      "stargazers_count": 272,
+      "stargazers_count": 273,
       "starred_at": "2025-04-14T15:09:53Z",
+      "pushed_at": "2026-12-10T19:31:38Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "joreilly/StarWars": {
       "categories": [
         "Mobile Development",
-        "Template/Boilerplate"
+        "Learning/Education"
       ],
-      "summary": "Minimal GraphQL Kotlin Multiplatform sample using Compose and SwiftUI.",
+      "summary": "Minimal GraphQL Kotlin Multiplatform sample with Compose and SwiftUI clients.",
       "description": "Minimal GraphQL based Jetpack Compose, Wear Compose and SwiftUI Kotlin Multiplatform sample (using StarWars endpoint - https://graphql.org/swapi-graphql)",
       "language": "Kotlin",
       "topics": [
@@ -1970,18 +2365,23 @@
       ],
       "html_url": "https://github.com/joreilly/StarWars",
       "homepage": null,
-      "stargazers_count": 244,
+      "stargazers_count": 245,
       "starred_at": "2025-04-07T01:14:08Z",
+      "pushed_at": "2026-12-19T09:22:50Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "jdepoix/youtube-transcript-api": {
       "categories": [
         "Library/Utility",
         "CLI Tool"
       ],
-      "summary": "Python API and CLI to fetch YouTube transcripts and subtitles without an API key.",
+      "summary": "Python API and CLI to fetch YouTube transcripts without an API key.",
       "description": "This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do!",
       "language": "Python",
       "topics": [
@@ -2005,17 +2405,22 @@
       ],
       "html_url": "https://github.com/jdepoix/youtube-transcript-api",
       "homepage": null,
-      "stargazers_count": 8626,
+      "stargazers_count": 8750,
       "starred_at": "2025-04-06T15:02:44Z",
+      "pushed_at": "2026-12-03T12:09:14Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "public-apis/public-apis": {
       "categories": [
         "Documentation"
       ],
-      "summary": "Curated collective list of free public APIs for developers.",
+      "summary": "Collective awesome list of free public APIs for developers.",
       "description": "A collective list of free APIs",
       "language": "Python",
       "topics": [
@@ -2035,18 +2440,23 @@
       ],
       "html_url": "https://github.com/public-apis/public-apis",
       "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-      "stargazers_count": 499724,
+      "stargazers_count": 506021,
       "starred_at": "2025-03-30T05:10:58Z",
+      "pushed_at": "2026-12-21T16:41:22Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "microsoft/ai-agents-for-beginners": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "18-lesson course teaching beginners how to build AI agents.",
+      "summary": "Eighteen-lesson beginner course on building AI agents.",
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "topics": [
@@ -2064,11 +2474,16 @@
       ],
       "html_url": "https://github.com/microsoft/ai-agents-for-beginners",
       "homepage": "https://aka.ms/ai-agents-beginners",
-      "stargazers_count": 79888,
+      "stargazers_count": 83970,
       "starred_at": "2025-03-27T01:20:25Z",
+      "pushed_at": "2026-12-19T16:54:45Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "sangatdesai/release-apk": {
       "categories": [
@@ -2081,18 +2496,23 @@
       "topics": [],
       "html_url": "https://github.com/sangatdesai/release-apk",
       "homepage": null,
-      "stargazers_count": 98,
+      "stargazers_count": 128,
       "starred_at": "2025-03-25T07:50:37Z",
+      "pushed_at": "2024-04-03T13:21:57Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-04-03 (2.7y)"
     },
     "f/prompts.chat": {
       "categories": [
         "AI/ML",
-        "Content/CMS"
+        "Documentation"
       ],
-      "summary": "Self-hostable platform to share and discover community AI prompts.",
+      "summary": "Open-source platform to share and discover community AI prompts.",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
       "topics": [
@@ -2117,34 +2537,44 @@
       ],
       "html_url": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
-      "stargazers_count": 177723,
+      "stargazers_count": 180651,
       "starred_at": "2025-03-25T05:56:13Z",
+      "pushed_at": "2026-12-23T08:25:22Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "mindverse/Second-Me": {
       "categories": [
         "AI/ML"
       ],
-      "summary": "Train a personalized AI clone of yourself.",
+      "summary": "Train a personalized AI self from your own data.",
       "description": "Train your AI self, amplify you, bridge the world",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/mindverse/Second-Me",
       "homepage": "https://home.second.me/",
-      "stargazers_count": 15702,
+      "stargazers_count": 15721,
       "starred_at": "2025-03-24T10:03:26Z",
+      "pushed_at": "2025-09-30T00:44:34Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "square/workflow-kotlin": {
       "categories": [
         "Library/Utility",
         "Mobile Development"
       ],
-      "summary": "Kotlin and Swift library for composable state machines driving UIs.",
+      "summary": "Kotlin/Swift library for composable state machines driving UI.",
       "description": "A Swift and Kotlin library for making composable state machines, and UIs driven by those state machines.",
       "language": "Kotlin",
       "topics": [
@@ -2157,34 +2587,44 @@
       ],
       "html_url": "https://github.com/square/workflow-kotlin",
       "homepage": "https://square.github.io/workflow",
-      "stargazers_count": 1123,
+      "stargazers_count": 1124,
       "starred_at": "2025-03-22T14:17:35Z",
+      "pushed_at": "2026-12-22T21:14:58Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "langchain-ai/local-deep-researcher": {
       "categories": [
         "AI/ML"
       ],
-      "summary": "Fully local AI assistant for web research and report writing.",
+      "summary": "Fully local LLM-powered web research and report writing assistant.",
       "description": "Fully local web research and report writing assistant",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/langchain-ai/local-deep-researcher",
       "homepage": null,
-      "stargazers_count": 9415,
+      "stargazers_count": 9449,
       "starred_at": "2025-03-18T05:33:36Z",
+      "pushed_at": "2026-10-15T12:10:51Z",
       "fork": false,
-      "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "archived": true,
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "TianxingChen/Embodied-AI-Guide": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "Tutorial guide to embodied AI and robotics.",
+      "summary": "Chinese guide and tutorials on embodied AI and robotics.",
       "description": "[Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide",
       "language": null,
       "topics": [
@@ -2198,17 +2638,22 @@
       ],
       "html_url": "https://github.com/TianxingChen/Embodied-AI-Guide",
       "homepage": "https://github.com/TianxingChen/Embodied-AI-Guide",
-      "stargazers_count": 16984,
+      "stargazers_count": 17306,
       "starred_at": "2025-03-18T05:31:08Z",
+      "pushed_at": "2026-11-17T19:28:33Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "michaelbull/kotlin-result": {
       "categories": [
         "Library/Utility"
       ],
-      "summary": "Multiplatform Kotlin Result monad for modeling success or failure.",
+      "summary": "Multiplatform Kotlin Result monad for success/failure modeling.",
       "description": "A multiplatform Result monad for modelling success or failure operations.",
       "language": "Kotlin",
       "topics": [
@@ -2229,35 +2674,45 @@
       ],
       "html_url": "https://github.com/michaelbull/kotlin-result",
       "homepage": null,
-      "stargazers_count": 1261,
+      "stargazers_count": 1259,
       "starred_at": "2025-03-17T09:27:31Z",
+      "pushed_at": "2026-07-04T03:27:54Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "linexjlin/GPTs": {
       "categories": [
         "AI/ML",
         "Documentation"
       ],
-      "summary": "Collection of leaked GPT prompts shared as reference material.",
+      "summary": "Collection of leaked system prompts from custom GPTs.",
       "description": "leaked prompts of GPTs",
       "language": null,
       "topics": [],
       "html_url": "https://github.com/linexjlin/GPTs",
       "homepage": null,
-      "stargazers_count": 32015,
+      "stargazers_count": 31998,
       "starred_at": "2025-03-17T09:19:29Z",
+      "pushed_at": "2024-09-27T03:31:47Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-09-27 (2.2y)"
     },
     "CherryHQ/cherry-studio": {
       "categories": [
         "AI/ML",
         "Productivity"
       ],
-      "summary": "AI workspace desktop app for models, agents, and productivity.",
+      "summary": "Desktop AI workspace for models, agents, RAG and productivity.",
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
       "topics": [
@@ -2277,18 +2732,23 @@
       ],
       "html_url": "https://github.com/CherryHQ/cherry-studio",
       "homepage": "https://cherryai.com",
-      "stargazers_count": 53595,
+      "stargazers_count": 54734,
       "starred_at": "2025-03-14T06:07:44Z",
+      "pushed_at": "2026-12-23T13:22:14Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "d2l-ai/d2l-zh": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "Chinese deep learning textbook with runnable notebooks used in universities.",
+      "summary": "Chinese deep learning textbook with runnable notebooks.",
       "description": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
       "language": "Python",
       "topics": [
@@ -2303,18 +2763,22 @@
       ],
       "html_url": "https://github.com/d2l-ai/d2l-zh",
       "homepage": "http://zh.d2l.ai",
-      "stargazers_count": 82556,
+      "stargazers_count": 83109,
       "starred_at": "2025-03-13T08:07:35Z",
+      "pushed_at": "2024-07-30T09:32:19Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-07-30 (2.4y)"
     },
     "krahets/hello-algo": {
       "categories": [
-        "Learning/Education",
-        "Documentation"
+        "Learning/Education"
       ],
-      "summary": "Illustrated data structures and algorithms tutorial with multi-language code.",
+      "summary": "Animated, multi-language data structures and algorithms tutorial book.",
       "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
       "language": "Python",
       "topics": [
@@ -2332,18 +2796,23 @@
       ],
       "html_url": "https://github.com/krahets/hello-algo",
       "homepage": "https://www.hello-algo.com",
-      "stargazers_count": 132388,
+      "stargazers_count": 133549,
       "starred_at": "2025-03-13T07:13:32Z",
+      "pushed_at": "2026-12-23T03:32:26Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "LLMBook-zh/LLMBook-zh.github.io": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "Chinese book on large language models by Zhao Xin and coauthors.",
+      "summary": "Chinese textbook on large language models by Zhao Xin et al.",
       "description": "《大语言模型》作者：赵鑫，李军毅，周昆，唐天一，文继荣",
       "language": "Python",
       "topics": [
@@ -2360,18 +2829,23 @@
       ],
       "html_url": "https://github.com/LLMBook-zh/LLMBook-zh.github.io",
       "homepage": "https://llmbook-zh.github.io/",
-      "stargazers_count": 4633,
+      "stargazers_count": 4650,
       "starred_at": "2025-03-12T09:07:24Z",
+      "pushed_at": "2025-09-02T05:29:52Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "andersrex/notesollama": {
       "categories": [
         "AI/ML",
         "Productivity"
       ],
-      "summary": "Apple Notes extension to chat with local LLMs via Ollama.",
+      "summary": "Apple Notes integration for chatting with local Ollama LLMs.",
       "description": "Use Ollama to talk to local LLMs in Apple Notes",
       "language": "Swift",
       "topics": [],
@@ -2379,49 +2853,64 @@
       "homepage": "https://smallest.app/notesollama",
       "stargazers_count": 708,
       "starred_at": "2025-03-08T05:20:31Z",
+      "pushed_at": "2025-08-04T03:27:23Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Admol/SystemDesign": {
       "categories": [
         "Learning/Education",
         "Documentation"
       ],
-      "summary": "Chinese translation of a system design interview guide.",
+      "summary": "Chinese translation of a system design interview guide for interview preparation.",
       "description": "系统设计面试：内幕指南（System Design Interview: An Insider’s Guide）",
       "language": null,
       "topics": [],
       "html_url": "https://github.com/Admol/SystemDesign",
       "homepage": "https://learning-guide.gitbook.io/system-design-interview",
-      "stargazers_count": 3099,
+      "stargazers_count": 3137,
       "starred_at": "2025-03-07T02:45:49Z",
+      "pushed_at": "2026-06-08T03:31:10Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "IsaacGemal/wikitok": {
       "categories": [
         "Other"
       ],
-      "summary": "TypeScript project with no description or topics provided.",
+      "summary": "TypeScript project with no description; purpose unclear from available metadata.",
       "description": "",
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/IsaacGemal/wikitok",
       "homepage": "https://wikitok.vercel.app",
-      "stargazers_count": 1321,
+      "stargazers_count": 1325,
       "starred_at": "2025-02-19T05:44:36Z",
+      "pushed_at": "2025-03-18T02:43:26Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "liriliri/aya": {
       "categories": [
         "Developer Tool",
         "Mobile Development"
       ],
-      "summary": "Desktop app for Android ADB device management and debugging.",
+      "summary": "Electron desktop app for managing Android devices via ADB.",
       "description": "Android ADB desktop app",
       "language": "TypeScript",
       "topics": [
@@ -2432,35 +2921,45 @@
       ],
       "html_url": "https://github.com/liriliri/aya",
       "homepage": "https://aya.liriliri.io",
-      "stargazers_count": 5589,
+      "stargazers_count": 5629,
       "starred_at": "2025-02-09T10:19:20Z",
+      "pushed_at": "2025-12-25T10:30:22Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "idootop/MagicMirror": {
       "categories": [
         "Image Processing",
         "AI/ML"
       ],
-      "summary": "Instant AI face swap tool for generating edited portraits.",
+      "summary": "AI-powered face swap application for instant image editing.",
       "description": "🪞 Instant AI Face Swap 一键 AI 换脸，发现更美的你",
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/idootop/MagicMirror",
       "homepage": null,
-      "stargazers_count": 2944,
+      "stargazers_count": 2955,
       "starred_at": "2024-11-29T08:37:06Z",
+      "pushed_at": "2025-07-10T03:59:06Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "cooderl/wewe-rss": {
       "categories": [
         "Content/CMS",
         "Web Framework"
       ],
-      "summary": "Self-hosted service generating RSS feeds for WeChat public accounts.",
+      "summary": "Self-hosted RSS generator for WeChat public accounts using WeRead.",
       "description": "🤗更优雅的微信公众号订阅方式，支持私有化部署、微信公众号RSS生成（基于微信读书）",
       "language": "TypeScript",
       "topics": [
@@ -2476,18 +2975,23 @@
       ],
       "html_url": "https://github.com/cooderl/wewe-rss",
       "homepage": null,
-      "stargazers_count": 9619,
+      "stargazers_count": 9604,
       "starred_at": "2024-11-19T10:06:36Z",
+      "pushed_at": "2026-03-20T00:22:37Z",
       "fork": false,
       "archived": true,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "ByteByteGoHq/system-design-101": {
       "categories": [
         "Learning/Education",
         "Documentation"
       ],
-      "summary": "Visual guides explaining complex systems for system design interview prep.",
+      "summary": "Visual explanations of complex systems for system design interview prep.",
       "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
       "language": null,
       "topics": [
@@ -2504,17 +3008,22 @@
       ],
       "html_url": "https://github.com/ByteByteGoHq/system-design-101",
       "homepage": "https://bytebytego.com/guides",
-      "stargazers_count": 91256,
+      "stargazers_count": 91872,
       "starred_at": "2024-11-18T08:33:35Z",
+      "pushed_at": "2025-04-04T17:30:30Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Cinnamon/kotaemon": {
       "categories": [
         "AI/ML"
       ],
-      "summary": "Open-source RAG-based tool for chatting with your documents.",
+      "summary": "Open-source RAG tool for chatting with your documents.",
       "description": "An open-source RAG-based tool for chatting with your documents.",
       "language": "Python",
       "topics": [
@@ -2525,17 +3034,22 @@
       ],
       "html_url": "https://github.com/Cinnamon/kotaemon",
       "homepage": "https://cinnamon.github.io/kotaemon/",
-      "stargazers_count": 25912,
+      "stargazers_count": 25975,
       "starred_at": "2024-11-16T08:03:49Z",
+      "pushed_at": "2026-07-14T16:53:59Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "JianXiao2021/ancient_text_generation_LLM": {
       "categories": [
         "AI/ML"
       ],
-      "summary": "LoRA fine-tuned LLM that generates classical Chinese from modern sentences.",
+      "summary": "LoRA-finetuned LLM generating classical Chinese-style sentences from modern Chinese.",
       "description": "输入现代汉语句子，生成古汉语风格的句子。基于荀子基座大模型，采用“文言文（古文）- 现代文平行语料”中的部分数据进行LoRA微调训练而得。",
       "language": "Python",
       "topics": [],
@@ -2543,64 +3057,81 @@
       "homepage": null,
       "stargazers_count": 289,
       "starred_at": "2024-11-16T08:03:28Z",
+      "pushed_at": "2024-08-27T05:21:29Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-08-27 (2.3y)"
     },
     "pangxiaobin/image-matting": {
       "categories": [
-        "Image Processing"
+        "Image Processing",
+        "Frontend Framework"
       ],
-      "summary": "AI image matting, format conversion, compression and ID photo tool.",
+      "summary": "Vue web app for AI matting, format conversion, compression, and ID photos.",
       "description": "AI抠图、格式转换、图片压缩、AI证件照",
       "language": "Vue",
       "topics": [],
       "html_url": "https://github.com/pangxiaobin/image-matting",
       "homepage": "https://matting.20133075.xyz/",
-      "stargazers_count": 1686,
+      "stargazers_count": 1762,
       "starred_at": "2024-11-13T14:26:43Z",
+      "pushed_at": "2026-08-16T12:30:11Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "tisfeng/Easydict": {
       "categories": [
         "Productivity",
-        "Image Processing"
+        "AI/ML"
       ],
-      "summary": "Elegant macOS dictionary and translator app with OCR and multiple engines.",
-      "description": "一个简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text. ",
+      "summary": "macOS dictionary and translation app with OCR and AI translation services.",
+      "description": "一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.",
       "language": "Swift",
       "topics": [
-        "app",
-        "baidu",
-        "bing",
+        "ai-translation",
+        "codex",
         "deepl",
+        "deepseek",
         "dictionary",
         "gemini",
         "google",
         "macos",
+        "mdict",
         "ocr",
+        "ollama",
         "openai",
         "shortcuts",
-        "tencent",
         "translate",
         "translator",
         "youdao"
       ],
       "html_url": "https://github.com/tisfeng/Easydict",
-      "homepage": null,
-      "stargazers_count": 15345,
+      "homepage": "https://easydict.app",
+      "stargazers_count": 15718,
       "starred_at": "2024-02-03T00:48:27Z",
+      "pushed_at": "2026-12-23T12:27:23Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "AwesomeVisa/awesome-immigration": {
       "categories": [
         "Documentation"
       ],
-      "summary": "Curated awesome list of long-term visas and immigration resources.",
+      "summary": "Curated awesome-list of long-term visas and immigration resources.",
       "description": "An Awesome list of long-term visas",
       "language": null,
       "topics": [
@@ -2612,15 +3143,20 @@
       ],
       "html_url": "https://github.com/AwesomeVisa/awesome-immigration",
       "homepage": "https://awesomevisa.com",
-      "stargazers_count": 1502,
+      "stargazers_count": 1507,
       "starred_at": "2023-07-19T08:44:04Z",
+      "pushed_at": "2026-11-25T02:54:45Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "easychen/one-person-businesses-methodology": {
       "categories": [
-        "Learning/Education"
+        "Documentation"
       ],
       "summary": "Methodology guide for running a one-person business.",
       "description": "一人公司方法论",
@@ -2628,18 +3164,23 @@
       "topics": [],
       "html_url": "https://github.com/easychen/one-person-businesses-methodology",
       "homepage": null,
-      "stargazers_count": 8394,
+      "stargazers_count": 8399,
       "starred_at": "2023-07-13T15:23:32Z",
+      "pushed_at": "2024-03-28T04:20:41Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-03-28 (2.7y)"
     },
     "AntonOsika/gpt-engineer": {
       "categories": [
         "Developer Tool",
         "AI/ML"
       ],
-      "summary": "CLI platform for experimenting with AI code generation.",
+      "summary": "CLI platform for experimenting with LLM-based code generation.",
       "description": "CLI platform to experiment with codegen. Precursor to: https://lovable.dev",
       "language": "Python",
       "topics": [
@@ -2656,16 +3197,21 @@
       ],
       "html_url": "https://github.com/AntonOsika/gpt-engineer",
       "homepage": null,
-      "stargazers_count": 54951,
+      "stargazers_count": 54904,
       "starred_at": "2023-06-23T04:08:58Z",
+      "pushed_at": "2025-05-14T10:15:10Z",
       "fork": false,
       "archived": true,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": true,
+      "outdated_reason": "Described as a precursor superseded by lovable.dev",
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "SeedV/generative-ai-roadmap": {
       "categories": [
-        "Learning/Education",
-        "AI/ML"
+        "Documentation",
+        "Learning/Education"
       ],
       "summary": "Roadmap of generative AI use cases and applications.",
       "description": "The roadmap of generative AI: use cases and applications | 生成式AI的应用路线图",
@@ -2675,16 +3221,21 @@
       "homepage": null,
       "stargazers_count": 618,
       "starred_at": "2023-06-14T14:54:10Z",
+      "pushed_at": "2026-07-31T12:36:13Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "JushBJJ/Mr.-Ranedeer-AI-Tutor": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "GPT-4 prompt for customizable personalized AI tutoring and learning.",
+      "summary": "GPT-4 prompt for customizable personalized AI tutoring.",
       "description": "A GPT-4 AI Tutor Prompt for customizable personalized learning experiences.",
       "language": null,
       "topics": [
@@ -2695,35 +3246,45 @@
       ],
       "html_url": "https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor",
       "homepage": "https://Mr-Ranedeer.com",
-      "stargazers_count": 29531,
+      "stargazers_count": 29515,
       "starred_at": "2023-06-12T14:00:33Z",
+      "pushed_at": "2025-09-30T08:08:00Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "guidance-ai/guidance": {
       "categories": [
         "AI/ML",
         "Library/Utility"
       ],
-      "summary": "Language for controlling and constraining large language model generation.",
+      "summary": "Language for controlling and constraining large language model outputs.",
       "description": "A guidance language for controlling large language models.",
       "language": "Jupyter Notebook",
       "topics": [],
       "html_url": "https://github.com/guidance-ai/guidance",
       "homepage": null,
-      "stargazers_count": 21825,
+      "stargazers_count": 21835,
       "starred_at": "2023-06-01T09:45:40Z",
+      "pushed_at": "2026-05-21T17:08:04Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "liaokongVFX/LangChain-Chinese-Getting-Started-Guide": {
       "categories": [
         "Learning/Education",
-        "AI/ML"
+        "Documentation"
       ],
-      "summary": "Chinese-language beginner tutorial for building apps with LangChain.",
+      "summary": "Chinese-language getting-started tutorial for LangChain.",
       "description": "LangChain 的中文入门教程",
       "language": null,
       "topics": [
@@ -2735,34 +3296,45 @@
       ],
       "html_url": "https://github.com/liaokongVFX/LangChain-Chinese-Getting-Started-Guide",
       "homepage": null,
-      "stargazers_count": 9149,
+      "stargazers_count": 9145,
       "starred_at": "2023-05-08T09:24:23Z",
+      "pushed_at": "2026-04-22T16:31:50Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "open-guides/og-aws": {
       "categories": [
         "Documentation",
         "Cloud/DevOps"
       ],
-      "summary": "Practical open guide to using Amazon Web Services.",
+      "summary": "Practical guide to Amazon Web Services.",
       "description": "📙 Amazon Web Services — a practical guide",
       "language": "Shell",
       "topics": [],
       "html_url": "https://github.com/open-guides/og-aws",
       "homepage": null,
-      "stargazers_count": 36463,
+      "stargazers_count": 36452,
       "starred_at": "2023-05-08T09:22:55Z",
+      "pushed_at": "2024-08-16T02:51:54Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-08-16 (2.4y)"
     },
     "labuladong/fucking-algorithm": {
       "categories": [
-        "Learning/Education"
+        "Learning/Education",
+        "Documentation"
       ],
-      "summary": "LeetCode algorithm explanations covering techniques and reasoning for interviews.",
+      "summary": "Algorithm and LeetCode interview preparation guide.",
       "description": "Crack LeetCode, not only how, but also why. ",
       "language": "Markdown",
       "topics": [
@@ -2777,18 +3349,23 @@
       ],
       "html_url": "https://github.com/labuladong/fucking-algorithm",
       "homepage": "https://labuladong.online/",
-      "stargazers_count": 136060,
+      "stargazers_count": 136163,
       "starred_at": "2023-03-17T03:45:02Z",
+      "pushed_at": "2026-10-18T11:43:51Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "android/compose-samples": {
       "categories": [
         "Mobile Development",
-        "Learning/Education"
+        "Template/Boilerplate"
       ],
-      "summary": "Official sample apps demonstrating Android Jetpack Compose UI.",
+      "summary": "Official Jetpack Compose sample apps for Android.",
       "description": "Official Jetpack Compose samples.",
       "language": "Kotlin",
       "topics": [
@@ -2798,11 +3375,16 @@
       ],
       "html_url": "https://github.com/android/compose-samples",
       "homepage": "https://developer.android.com/jetpack/compose",
-      "stargazers_count": 23568,
+      "stargazers_count": 23612,
       "starred_at": "2023-02-10T04:12:20Z",
+      "pushed_at": "2026-12-21T07:08:18Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "JakeWharton/picnic": {
       "categories": [
@@ -2814,16 +3396,21 @@
       "topics": [],
       "html_url": "https://github.com/JakeWharton/picnic",
       "homepage": null,
-      "stargazers_count": 976,
+      "stargazers_count": 973,
       "starred_at": "2022-02-26T08:34:50Z",
+      "pushed_at": "2026-12-20T03:53:44Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "mobile-dev-inc/dadb": {
       "categories": [
         "Library/Utility",
-        "Mobile Development"
+        "Developer Tool"
       ],
       "summary": "Kotlin/Java library connecting directly to Android devices without adb.",
       "description": "A Kotlin/Java library to connect directly to an Android device without an adb binary or an ADB server",
@@ -2831,18 +3418,23 @@
       "topics": [],
       "html_url": "https://github.com/mobile-dev-inc/dadb",
       "homepage": null,
-      "stargazers_count": 1227,
+      "stargazers_count": 1237,
       "starred_at": "2021-12-09T03:27:15Z",
+      "pushed_at": "2026-06-22T18:28:21Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "githubhaohao/LearnFFmpeg": {
       "categories": [
         "Learning/Education",
         "Image Processing"
       ],
-      "summary": "Android FFmpeg tutorial for audio and video development.",
+      "summary": "Chinese tutorial series on Android FFmpeg audio and video development.",
       "description": "Android FFmpeg 音视频开发教程",
       "language": "C++",
       "topics": [
@@ -2857,35 +3449,45 @@
       ],
       "html_url": "https://github.com/githubhaohao/LearnFFmpeg",
       "homepage": null,
-      "stargazers_count": 1619,
+      "stargazers_count": 1618,
       "starred_at": "2021-12-07T04:13:58Z",
+      "pushed_at": "2025-10-22T15:17:58Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "microsoft/AI-System": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "Educational resource collection on AI systems and infrastructure.",
+      "summary": "Educational resource collection covering AI systems and infrastructure.",
       "description": "System for AI Education Resource.",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/microsoft/AI-System",
       "homepage": "https://microsoft.github.io/AI-System/",
-      "stargazers_count": 4360,
+      "stargazers_count": 4373,
       "starred_at": "2021-12-02T06:16:46Z",
+      "pushed_at": "2024-10-25T05:23:28Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-10-25 (2.2y)"
     },
     "izackwu/TeachYourselfCS-CN": {
       "categories": [
         "Learning/Education",
         "Documentation"
       ],
-      "summary": "Chinese translation of the TeachYourselfCS self-study computer science curriculum.",
+      "summary": "Chinese translation of the TeachYourselfCS self-study curriculum.",
       "description": "TeachYourselfCS 的中文翻译 |  A Chinese translation of TeachYourselfCS",
       "language": null,
       "topics": [
@@ -2896,18 +3498,23 @@
       ],
       "html_url": "https://github.com/izackwu/TeachYourselfCS-CN",
       "homepage": "https://teachyourselfcs.com/",
-      "stargazers_count": 22218,
+      "stargazers_count": 22232,
       "starred_at": "2021-11-16T03:18:18Z",
+      "pushed_at": "2023-01-18T11:23:31Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2023-01-18 (3.9y)"
     },
     "ossu/computer-science": {
       "categories": [
         "Learning/Education",
         "Documentation"
       ],
-      "summary": "Curated path to a free self-taught computer science education.",
+      "summary": "Curated path for a free self-taught computer science education.",
       "description": "🎓 Path to a free self-taught education in Computer Science!",
       "language": "HTML",
       "topics": [
@@ -2918,17 +3525,22 @@
       ],
       "html_url": "https://github.com/ossu/computer-science",
       "homepage": "https://cs.ossu.dev",
-      "stargazers_count": 211202,
+      "stargazers_count": 213938,
       "starred_at": "2021-11-16T03:18:13Z",
+      "pushed_at": "2026-12-09T03:50:07Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "spring2go/cs_study_plan": {
       "categories": [
         "Learning/Education"
       ],
-      "summary": "Hardcore self-study plan for computer science, software engineering and system architecture.",
+      "summary": "Hardcore self-study plan for computer science, software engineering and architecture.",
       "description": "一份硬核(hardcore)计算机科学CS自学计划，偏向软件工程和系统架构方向",
       "language": null,
       "topics": [
@@ -2941,32 +3553,42 @@
       ],
       "html_url": "https://github.com/spring2go/cs_study_plan",
       "homepage": null,
-      "stargazers_count": 4414,
+      "stargazers_count": 4418,
       "starred_at": "2021-11-15T04:22:56Z",
+      "pushed_at": "2024-08-16T02:54:08Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-08-16 (2.4y)"
     },
     "jackfrued/Python-100-Days": {
       "categories": [
         "Learning/Education"
       ],
-      "summary": "100-day Python tutorial taking beginners from novice to master.",
+      "summary": "100-day Python curriculum taking beginners to advanced proficiency.",
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "topics": [],
       "html_url": "https://github.com/jackfrued/Python-100-Days",
       "homepage": null,
-      "stargazers_count": 187885,
+      "stargazers_count": 188207,
       "starred_at": "2021-11-02T06:43:53Z",
+      "pushed_at": "2026-07-29T15:18:29Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Tencent/secguide": {
       "categories": [
-        "Security",
-        "Documentation"
+        "Documentation",
+        "Security"
       ],
       "summary": "Developer-oriented code security guidelines and best practices.",
       "description": "面向开发人员梳理的代码安全指南",
@@ -2977,17 +3599,22 @@
       ],
       "html_url": "https://github.com/Tencent/secguide",
       "homepage": null,
-      "stargazers_count": 13436,
+      "stargazers_count": 13434,
       "starred_at": "2021-10-15T09:01:14Z",
+      "pushed_at": "2023-03-20T09:57:37Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2023-03-20 (3.8y)"
     },
     "wolverinn/Waking-Up": {
       "categories": [
         "Learning/Education"
       ],
-      "summary": "Computer science fundamentals interview questions with follow-ups and answers.",
+      "summary": "Chinese interview question bank covering CS fundamentals with answers.",
       "description": "计算机基础（计算机网络/操作系统/数据库/Git...）面试问题全面总结，包含详细的follow-up question以及答案；全部采用【问题+追问+答案】的形式，即拿即用，直击互联网大厂面试；可用于模拟面试、面试前复习、短期内快速备战面试...",
       "language": null,
       "topics": [
@@ -3002,17 +3629,22 @@
       ],
       "html_url": "https://github.com/wolverinn/Waking-Up",
       "homepage": null,
-      "stargazers_count": 10309,
+      "stargazers_count": 10319,
       "starred_at": "2021-09-23T09:33:12Z",
+      "pushed_at": "2024-10-29T10:23:02Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-10-29 (2.1y)"
     },
     "skylot/jadx": {
       "categories": [
         "Developer Tool"
       ],
-      "summary": "Dex to Java decompiler for Android application analysis.",
+      "summary": "Dex to Java decompiler for Android APK and DEX files.",
       "description": "Dex to Java decompiler",
       "language": "Java",
       "topics": [
@@ -3023,18 +3655,23 @@
       ],
       "html_url": "https://github.com/skylot/jadx",
       "homepage": null,
-      "stargazers_count": 51868,
+      "stargazers_count": 52434,
       "starred_at": "2021-09-10T09:24:35Z",
+      "pushed_at": "2026-12-22T23:36:55Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "dunwu/javacore": {
       "categories": [
         "Learning/Education",
         "Documentation"
       ],
-      "summary": "Experience-based summary of core Java technology concepts.",
+      "summary": "Chinese-language notes and tutorials on Java core technologies.",
       "description": "☕ JavaCore 是对 Java 核心技术的经验总结。",
       "language": "Java",
       "topics": [
@@ -3049,17 +3686,22 @@
       ],
       "html_url": "https://github.com/dunwu/javacore",
       "homepage": "https://dunwu.github.io/javacore/",
-      "stargazers_count": 3330,
+      "stargazers_count": 3328,
       "starred_at": "2021-08-13T08:52:42Z",
+      "pushed_at": "2026-09-13T23:30:58Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "jwasham/coding-interview-university": {
       "categories": [
         "Learning/Education"
       ],
-      "summary": "Complete computer science study plan for coding interview preparation.",
+      "summary": "Complete computer science study plan for software engineering interviews.",
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
       "topics": [
@@ -3078,18 +3720,23 @@
       ],
       "html_url": "https://github.com/jwasham/coding-interview-university",
       "homepage": null,
-      "stargazers_count": 364458,
+      "stargazers_count": 366063,
       "starred_at": "2021-05-10T08:48:20Z",
+      "pushed_at": "2026-11-07T16:03:02Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Tencent/Shadow": {
       "categories": [
         "Mobile Development",
-        "Library/Utility"
+        "Developer Tool"
       ],
-      "summary": "Zero-reflection dynamic Android plugin framework.",
+      "summary": "Zero-reflection dynamic Android plugin framework for modular apps.",
       "description": "零反射全动态Android插件框架",
       "language": "Java",
       "topics": [
@@ -3097,17 +3744,22 @@
       ],
       "html_url": "https://github.com/Tencent/Shadow",
       "homepage": null,
-      "stargazers_count": 7787,
+      "stargazers_count": 7785,
       "starred_at": "2021-03-18T08:16:36Z",
+      "pushed_at": "2026-10-19T02:48:38Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Moosphan/Android-Daily-Interview": {
       "categories": [
         "Learning/Education"
       ],
-      "summary": "Daily Android interview questions for study and interview preparation.",
+      "summary": "Daily Android interview questions for interview preparation.",
       "description": ":pushpin:每工作日更新一道 Android 面试题，小聚成河，大聚成江，共勉之～",
       "language": null,
       "topics": [
@@ -3118,34 +3770,45 @@
       ],
       "html_url": "https://github.com/Moosphan/Android-Daily-Interview",
       "homepage": null,
-      "stargazers_count": 5611,
+      "stargazers_count": 5609,
       "starred_at": "2021-03-11T09:03:36Z",
+      "pushed_at": "2026-05-29T08:46:54Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "easychen/howto-make-more-money": {
       "categories": [
-        "Documentation"
+        "Learning/Education",
+        "Productivity"
       ],
-      "summary": "Guide book on how programmers can earn side income.",
+      "summary": "Chinese guide on earning side income as a programmer.",
       "description": "程序员如何优雅的挣零花钱，2.0版，升级为小书了。Most of this not work outside China , so no English translate",
       "language": "PHP",
       "topics": [],
       "html_url": "https://github.com/easychen/howto-make-more-money",
       "homepage": "https://howto-make-more-money.easychen.vercel.app/",
-      "stargazers_count": 18746,
+      "stargazers_count": 18790,
       "starred_at": "2020-12-11T03:27:21Z",
+      "pushed_at": "2024-03-28T04:24:22Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-03-28 (2.7y)"
     },
     "nianticlabs/monodepth2": {
       "categories": [
         "AI/ML",
         "Image Processing"
       ],
-      "summary": "PyTorch model for monocular depth estimation from single images.",
+      "summary": "Self-supervised monocular depth estimation from single images using PyTorch.",
       "description": "[ICCV 2019] Monocular depth estimation from a single image",
       "language": "Jupyter Notebook",
       "topics": [
@@ -3159,15 +3822,21 @@
       ],
       "html_url": "https://github.com/nianticlabs/monodepth2",
       "homepage": null,
-      "stargazers_count": 4513,
+      "stargazers_count": 4510,
       "starred_at": "2020-09-01T02:03:59Z",
+      "pushed_at": "2026-11-02T12:38:08Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "android/gradle-recipes": {
       "categories": [
-        "Developer Tool"
+        "Developer Tool",
+        "Documentation"
       ],
       "summary": "Ready-to-use recipes for common Android Gradle build customizations.",
       "description": "Ready-to-use recipes for common build customizations that showcase the Android Gradle plugin's public APIs and DSL.",
@@ -3175,17 +3844,22 @@
       "topics": [],
       "html_url": "https://github.com/android/gradle-recipes",
       "homepage": null,
-      "stargazers_count": 2370,
+      "stargazers_count": 2367,
       "starred_at": "2020-07-13T02:41:35Z",
+      "pushed_at": "2026-12-15T17:25:27Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "greyireland/algorithm-pattern": {
       "categories": [
         "Learning/Education"
       ],
-      "summary": "Algorithm pattern guide for LeetCode practice and interview prep.",
+      "summary": "Algorithm pattern practice guide for LeetCode-style interview prep.",
       "description": "Algorithm Patterns — the most scientific way to practice, the fastest path to an offer. You deserve it~ ",
       "language": "Go",
       "topics": [
@@ -3197,18 +3871,23 @@
       ],
       "html_url": "https://github.com/greyireland/algorithm-pattern",
       "homepage": "https://greyireland.gitbook.io/algorithm-pattern",
-      "stargazers_count": 15459,
+      "stargazers_count": 15458,
       "starred_at": "2020-07-07T23:53:00Z",
+      "pushed_at": "2026-05-30T13:52:31Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "codecrafters-io/build-your-own-x": {
       "categories": [
         "Learning/Education",
         "Documentation"
       ],
-      "summary": "Curated tutorials for rebuilding popular technologies from scratch.",
+      "summary": "Curated list of tutorials for rebuilding technologies from scratch.",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "topics": [
@@ -3221,18 +3900,23 @@
       ],
       "html_url": "https://github.com/codecrafters-io/build-your-own-x",
       "homepage": "https://codecrafters.io",
-      "stargazers_count": 563309,
+      "stargazers_count": 570704,
       "starred_at": "2020-06-20T05:17:21Z",
+      "pushed_at": "2026-12-22T06:37:35Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "apachecn/ailearning": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "Chinese tutorials covering data analysis, machine learning and deep learning.",
+      "summary": "Chinese tutorials and practical examples for data analysis, machine learning, and deep learning.",
       "description": "AiLearning：数据分析+机器学习实战+线性代数+PyTorch+NLTK+TF2",
       "language": "Python",
       "topics": [
@@ -3259,18 +3943,23 @@
       ],
       "html_url": "https://github.com/apachecn/ailearning",
       "homepage": "http://ailearning.apachecn.org/",
-      "stargazers_count": 42631,
+      "stargazers_count": 42652,
       "starred_at": "2020-02-24T14:31:25Z",
+      "pushed_at": "2024-11-12T16:21:55Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-11-12 (2.1y)"
     },
     "igorwojda/android-showcase": {
       "categories": [
-        "Template/Boilerplate",
-        "Mobile Development"
+        "Mobile Development",
+        "Template/Boilerplate"
       ],
-      "summary": "Android app showcasing best practices with Kotlin, MVVM and clean architecture.",
+      "summary": "Android showcase app demonstrating Kotlin, Jetpack, Clean Architecture, MVVM, and testing best practices.",
       "description": "💎 Android application following best practices:  Kotlin, Coroutines, JetPack, Clean Architecture, Feature Modules, Tests, MVVM, DI, Static Analysis...",
       "language": "Kotlin",
       "topics": [
@@ -3287,34 +3976,45 @@
       ],
       "html_url": "https://github.com/igorwojda/android-showcase",
       "homepage": null,
-      "stargazers_count": 6808,
+      "stargazers_count": 6813,
       "starred_at": "2019-08-26T01:33:00Z",
+      "pushed_at": "2026-12-19T02:03:01Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "scutan90/DeepLearning-500-questions": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "Q&A book covering deep learning, ML and computer vision fundamentals.",
+      "summary": "Chinese question-and-answer handbook covering probability, linear algebra, machine learning, and deep learning.",
       "description": "深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。   未完待续............ 如有意合作，联系scutjy2015@163.com                     版权所有，违权必究       Tan 2018.06",
       "language": "JavaScript",
       "topics": [],
       "html_url": "https://github.com/scutan90/DeepLearning-500-questions",
       "homepage": "https://github.com/scutan90/DeepLearning-500-questions",
-      "stargazers_count": 57717,
+      "stargazers_count": 57747,
       "starred_at": "2019-03-20T03:15:53Z",
+      "pushed_at": "2024-06-26T12:10:14Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-06-26 (2.5y)"
     },
     "KeepSafe/dexcount-gradle-plugin": {
       "categories": [
-        "Developer Tool"
+        "Developer Tool",
+        "Mobile Development"
       ],
-      "summary": "Gradle plugin reporting method reference counts in Android APKs.",
+      "summary": "Gradle plugin reporting Android APK method reference counts on every build.",
       "description": "A Gradle plugin to report the number of method references in your APK on every build.",
       "language": "Java",
       "topics": [
@@ -3324,17 +4024,22 @@
       ],
       "html_url": "https://github.com/KeepSafe/dexcount-gradle-plugin",
       "homepage": "https://keepsafe.github.io/dexcount-gradle-plugin/",
-      "stargazers_count": 3071,
+      "stargazers_count": 3068,
       "starred_at": "2018-10-10T08:06:14Z",
+      "pushed_at": "2026-11-11T05:18:52Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "sparanoid/chinese-copywriting-guidelines": {
       "categories": [
         "Documentation"
       ],
-      "summary": "Guidelines for better Chinese copywriting and typography.",
+      "summary": "Chinese copywriting and typography guidelines for clearer written communication.",
       "description": "Chinese copywriting guidelines for better written communication／中文文案排版指北",
       "language": null,
       "topics": [
@@ -3350,17 +4055,23 @@
       ],
       "html_url": "https://github.com/sparanoid/chinese-copywriting-guidelines",
       "homepage": null,
-      "stargazers_count": 15847,
+      "stargazers_count": 15899,
       "starred_at": "2018-08-27T10:29:58Z",
+      "pushed_at": "2026-10-12T09:37:50Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "crossoverJie/JCSprout": {
       "categories": [
-        "Learning/Education"
+        "Learning/Education",
+        "Library/Utility"
       ],
-      "summary": "Java core learning notes covering basics, concurrency, and algorithms.",
+      "summary": "Java core knowledge notes covering basics, concurrency, algorithms, JVM, and Netty.",
       "description": "👨‍🎓 Java Core Sprout : basic, concurrent, algorithm ",
       "language": "Java",
       "topics": [
@@ -3373,17 +4084,22 @@
       ],
       "html_url": "https://github.com/crossoverJie/JCSprout",
       "homepage": "https://crossoverjie.top/JCSprout",
-      "stargazers_count": 26786,
+      "stargazers_count": 26752,
       "starred_at": "2018-06-21T06:32:45Z",
+      "pushed_at": "2024-05-21T02:46:20Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-05-21 (2.6y)"
     },
     "CaMnter/BasicExercises": {
       "categories": [
         "Learning/Education"
       ],
-      "summary": "Personal Java practice playground for algorithms and data structures.",
+      "summary": "Personal Java practice playground covering algorithms, data structures, threads, and design patterns.",
       "description": "📘 Personal basic practice test playground.",
       "language": "Java",
       "topics": [
@@ -3402,15 +4118,21 @@
       "homepage": null,
       "stargazers_count": 78,
       "starred_at": "2018-04-12T03:07:55Z",
+      "pushed_at": "2018-06-24T12:22:15Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2018-06-24 (8.5y)"
     },
     "amitshekhariitbhu/android-interview-questions": {
       "categories": [
-        "Learning/Education"
+        "Learning/Education",
+        "Mobile Development"
       ],
-      "summary": "Cheat sheet of Android interview questions and answers.",
+      "summary": "Android interview questions and answers cheat sheet for interview preparation.",
       "description": "Your Cheat Sheet For Android Interview - Android Interview Questions and Answers",
       "language": "Java",
       "topics": [
@@ -3434,17 +4156,22 @@
       ],
       "html_url": "https://github.com/amitshekhariitbhu/android-interview-questions",
       "homepage": "https://outcomeschool.com/program/android",
-      "stargazers_count": 12365,
+      "stargazers_count": 12366,
       "starred_at": "2018-03-27T10:06:03Z",
+      "pushed_at": "2026-03-21T09:31:59Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "chinese-poetry/chinese-poetry": {
       "categories": [
         "Database"
       ],
-      "summary": "Comprehensive JSON database of classical Chinese poetry.",
+      "summary": "Comprehensive JSON database of Chinese poetry from the Tang and Song dynasties.",
       "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。",
       "language": "JavaScript",
       "topics": [
@@ -3457,33 +4184,45 @@
       ],
       "html_url": "https://github.com/chinese-poetry/chinese-poetry",
       "homepage": "https://awesome-poetry.top/",
-      "stargazers_count": 54441,
+      "stargazers_count": 54937,
       "starred_at": "2018-02-04T02:28:07Z",
+      "pushed_at": "2026-06-17T01:56:08Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "pcottle/learnGitBranching": {
       "categories": [
-        "Learning/Education"
+        "Learning/Education",
+        "Developer Tool"
       ],
-      "summary": "Interactive git visualization and tutorial for mastering branching.",
+      "summary": "Interactive Git visualization and tutorial for learning branching and version control.",
       "description": "An interactive git visualization and tutorial. Aspiring students of git can use this app to educate and challenge themselves towards mastery of git!",
       "language": "JavaScript",
       "topics": [],
       "html_url": "https://github.com/pcottle/learnGitBranching",
       "homepage": "https://pcottle.github.io/learnGitBranching/",
-      "stargazers_count": 34229,
+      "stargazers_count": 34346,
       "starred_at": "2017-12-25T01:57:35Z",
+      "pushed_at": "2026-12-21T16:21:06Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "tesseract-ocr/tesseract": {
       "categories": [
-        "Image Processing"
+        "Image Processing",
+        "AI/ML"
       ],
-      "summary": "Open source OCR engine for text recognition in images.",
+      "summary": "Open source OCR engine with LSTM-based text recognition.",
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "topics": [
@@ -3497,17 +4236,23 @@
       ],
       "html_url": "https://github.com/tesseract-ocr/tesseract",
       "homepage": "https://tesseract-ocr.github.io/",
-      "stargazers_count": 77561,
+      "stargazers_count": 78054,
       "starred_at": "2017-11-08T01:38:13Z",
+      "pushed_at": "2026-12-21T16:04:07Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "hankcs/HanLP": {
       "categories": [
-        "AI/ML"
+        "AI/ML",
+        "Library/Utility"
       ],
-      "summary": "Chinese NLP library for segmentation, tagging, and parsing.",
+      "summary": "Chinese NLP toolkit for segmentation, tagging, parsing and classification.",
       "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
       "language": "Python",
       "topics": [
@@ -3522,17 +4267,23 @@
       ],
       "html_url": "https://github.com/hankcs/HanLP",
       "homepage": "https://hanlp.hankcs.com/",
-      "stargazers_count": 36535,
+      "stargazers_count": 36560,
       "starred_at": "2017-11-06T01:23:36Z",
+      "pushed_at": "2026-12-23T04:52:08Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "freeCodeCamp/freeCodeCamp": {
       "categories": [
-        "Learning/Education"
+        "Learning/Education",
+        "Web Framework"
       ],
-      "summary": "Open-source curriculum and platform for learning programming for free.",
+      "summary": "Open-source curriculum and platform for learning programming and math.",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
       "topics": [
@@ -3554,34 +4305,44 @@
       ],
       "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "homepage": "https://contribute.freecodecamp.org",
-      "stargazers_count": 459245,
+      "stargazers_count": 460520,
       "starred_at": "2017-04-06T06:40:09Z",
+      "pushed_at": "2026-12-23T09:28:42Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "exacity/deeplearningbook-chinese": {
       "categories": [
         "Documentation",
-        "AI/ML"
+        "Learning/Education"
       ],
-      "summary": "Chinese translation of the Deep Learning Book, a reference text on machine learning.",
+      "summary": "Chinese translation of the Deep Learning book.",
       "description": "Deep Learning Book Chinese Translation",
       "language": "TeX",
       "topics": [],
       "html_url": "https://github.com/exacity/deeplearningbook-chinese",
       "homepage": "https://exacity.github.io/deeplearningbook-chinese",
-      "stargazers_count": 37999,
+      "stargazers_count": 38216,
       "starred_at": "2017-03-20T09:44:37Z",
+      "pushed_at": "2019-12-03T04:25:44Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2019-12-03 (7.1y)"
     },
     "shimohq/chinese-programmer-wrong-pronunciation": {
       "categories": [
         "Documentation"
       ],
-      "summary": "Reference list of English words Chinese programmers commonly mispronounce.",
+      "summary": "Reference list of commonly mispronounced English words by Chinese programmers.",
       "description": "中国程序员容易发音错误的单词",
       "language": "JavaScript",
       "topics": [
@@ -3592,35 +4353,45 @@
       ],
       "html_url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation",
       "homepage": null,
-      "stargazers_count": 23376,
+      "stargazers_count": 23381,
       "starred_at": "2017-03-10T08:16:39Z",
+      "pushed_at": "2026-09-11T02:52:29Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "skyline75489/what-happens-when-zh_CN": {
       "categories": [
         "Documentation",
         "Learning/Education"
       ],
-      "summary": "Chinese translation of the classic guide explaining what happens when you visit a URL.",
+      "summary": "Chinese translation of the what-happens-when networking explainer.",
       "description": "What-happens-when 的中文翻译，原仓库 https://github.com/alex/what-happens-when",
       "language": null,
       "topics": [],
       "html_url": "https://github.com/skyline75489/what-happens-when-zh_CN",
       "homepage": null,
-      "stargazers_count": 8057,
+      "stargazers_count": 8051,
       "starred_at": "2017-03-06T11:05:57Z",
+      "pushed_at": "2022-05-19T04:05:39Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2022-05-19 (4.6y)"
     },
     "judasn/Linux-Tutorial": {
       "categories": [
-        "Documentation",
-        "Learning/Education"
+        "Learning/Education",
+        "Documentation"
       ],
-      "summary": "Tutorial book teaching Linux fundamentals to Java developers.",
+      "summary": "Linux tutorial written for Java programmers.",
       "description": "《Java 程序员眼中的 Linux》",
       "language": "Shell",
       "topics": [
@@ -3638,18 +4409,22 @@
       ],
       "html_url": "https://github.com/judasn/Linux-Tutorial",
       "homepage": "https://github.com/judasn/Linux-Tutorial",
-      "stargazers_count": 8706,
+      "stargazers_count": 8709,
       "starred_at": "2017-01-13T04:44:01Z",
+      "pushed_at": "2022-06-11T07:40:03Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2022-06-11 (4.5y)"
     },
     "francistao/LearningNotes": {
       "categories": [
-        "Learning/Education",
-        "Documentation"
+        "Learning/Education"
       ],
-      "summary": "Personal study notes covering Android, Java and JVM concepts.",
+      "summary": "Personal study notes on Android, Java and JVM.",
       "description": "Enjoy Learning.",
       "language": null,
       "topics": [
@@ -3659,28 +4434,38 @@
       ],
       "html_url": "https://github.com/francistao/LearningNotes",
       "homepage": null,
-      "stargazers_count": 13134,
+      "stargazers_count": 13129,
       "starred_at": "2016-11-16T08:48:14Z",
+      "pushed_at": "2024-08-13T17:24:18Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2024-08-13 (2.4y)"
     },
     "simple-android-framework/android_design_patterns_analysis": {
       "categories": [
         "Learning/Education",
-        "Mobile Development"
+        "Documentation"
       ],
-      "summary": "Analysis of design patterns found in Android framework source code.",
+      "summary": "Analysis of design patterns in Android source code.",
       "description": "Android源码设计模式分析项目",
       "language": "Java",
       "topics": [],
       "html_url": "https://github.com/simple-android-framework/android_design_patterns_analysis",
       "homepage": null,
-      "stargazers_count": 2665,
+      "stargazers_count": 2660,
       "starred_at": "2016-03-14T02:21:58Z",
+      "pushed_at": "2023-09-26T09:34:23Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": true,
+      "dormant_reason": "no push since 2023-09-26 (3.2y)"
     },
     "Yalantis/uCrop": {
       "categories": [
@@ -3702,18 +4487,23 @@
       ],
       "html_url": "https://github.com/Yalantis/uCrop",
       "homepage": "https://yalantis.com/blog/introducing-ucrop-our-own-image-cropping-library-for-android/",
-      "stargazers_count": 12078,
+      "stargazers_count": 12071,
       "starred_at": "2016-01-24T13:23:23Z",
+      "pushed_at": "2025-08-07T16:51:43Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "FlareStarter/flarestarter": {
       "categories": [
         "Template/Boilerplate",
         "Web Framework"
       ],
-      "summary": "Full-stack edge-native SaaS starter template built with TanStack Start and Cloudflare Workers.",
+      "summary": "Edge-native SaaS starter using TanStack Start, Cloudflare Workers, and Drizzle.",
       "description": "A full-stack, edge-native SaaS starter built with TanStack Start + Cloudflare Workers  | 基于 TanStack Start + Cloudflare Workers 构建的全栈、边缘原生 SaaS 起步模板 ",
       "language": "TypeScript",
       "topics": [
@@ -3732,49 +4522,62 @@
       ],
       "html_url": "https://github.com/FlareStarter/flarestarter",
       "homepage": "https://flarestarter.com",
-      "stargazers_count": 466,
+      "stargazers_count": 477,
       "starred_at": "2026-07-18T10:27:45Z",
+      "pushed_at": "2026-08-07T14:25:43Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "odysseus-dev/odysseus": {
       "categories": [
-        "AI/ML",
-        "Productivity"
+        "AI/ML"
       ],
-      "summary": "Self-hosted AI workspace for running and managing AI-powered tasks.",
+      "summary": "Self-hosted AI workspace for running AI tools locally.",
       "description": "Self-hosted AI workspace. ",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/odysseus-dev/odysseus",
       "homepage": "https://odysseus-dev.github.io/odysseus",
-      "stargazers_count": 95746,
+      "stargazers_count": 96537,
       "starred_at": "2026-06-02T05:15:52Z",
+      "pushed_at": "2026-12-22T12:38:32Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "andrewyng/openworker": {
       "categories": [
-        "AI/ML"
+        "Other"
       ],
-      "summary": "Python project from Andrew Ng, likely an AI agent or worker framework.",
+      "summary": "Rust project with no description or topics provided.",
       "description": "",
-      "language": "Python",
+      "language": "Rust",
       "topics": [],
       "html_url": "https://github.com/andrewyng/openworker",
       "homepage": "http://openworker.com",
-      "stargazers_count": 19408,
+      "stargazers_count": 24155,
       "starred_at": "2026-08-06T12:01:46Z",
+      "pushed_at": "2026-12-22T18:20:02Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "deepseek-ai/deepseek-harness": {
       "categories": [
-        "AI/ML",
-        "Developer Tool"
+        "AI/ML"
       ],
       "summary": "Plugin-based harness framework for building AI agents.",
       "description": "DeepSeek Harness: Everything is a Plugin.",
@@ -3787,18 +4590,23 @@
       ],
       "html_url": "https://github.com/deepseek-ai/deepseek-harness",
       "homepage": "https://deepseek.com/harness",
-      "stargazers_count": 282765,
+      "stargazers_count": 299108,
       "starred_at": "2026-08-13T15:13:59Z",
+      "pushed_at": "2026-12-23T08:32:16Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "tw93/Kami": {
       "categories": [
-        "Developer Tool",
-        "Documentation"
+        "AI/ML",
+        "Developer Tool"
       ],
-      "summary": "Layout rules and templates letting AI agents export PDF, PNG and PowerPoint.",
+      "summary": "Layout rules and templates letting AI agents export PDF, PNG, and PowerPoint.",
       "description": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
       "language": "HTML",
       "topics": [
@@ -3813,34 +4621,44 @@
       ],
       "html_url": "https://github.com/tw93/Kami",
       "homepage": "https://kami.tw93.fun",
-      "stargazers_count": 12563,
+      "stargazers_count": 12887,
       "starred_at": "2026-08-17T10:29:36Z",
+      "pushed_at": "2026-12-05T05:45:28Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "overwirehq/claude-code-telegram": {
       "categories": [
-        "Messaging/Chat",
-        "AI/ML"
+        "AI/ML",
+        "Messaging/Chat"
       ],
-      "summary": "Telegram bot giving remote AI-assisted access to Claude Code projects.",
+      "summary": "Telegram bot giving remote access to Claude Code with persistent AI coding sessions.",
       "description": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance and session persistence.",
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/overwirehq/claude-code-telegram",
       "homepage": null,
-      "stargazers_count": 2828,
+      "stargazers_count": 2847,
       "starred_at": "2026-03-24T11:16:44Z",
+      "pushed_at": "2026-12-08T15:35:18Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "PC2005-cloud/dsh-pet": {
       "categories": [
         "Other"
       ],
-      "summary": "Transparent animated desktop pet with AI-generated custom assets.",
+      "summary": "Desktop pet plugin with transparent animations and AI-generated custom assets.",
       "description": "DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物",
       "language": "TypeScript",
       "topics": [
@@ -3851,18 +4669,23 @@
       ],
       "html_url": "https://github.com/PC2005-cloud/dsh-pet",
       "homepage": "https://www.npmjs.com/package/dsh-pet",
-      "stargazers_count": 6414,
+      "stargazers_count": 7389,
       "starred_at": "2026-10-19T02:44:37Z",
+      "pushed_at": "2026-12-12T04:45:15Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Marvae/douban-cli": {
       "categories": [
         "CLI Tool",
         "AI/ML"
       ],
-      "summary": "Terminal CLI for Douban movies and books with AI agent skill and backup export.",
+      "summary": "Terminal CLI for Douban movies, books, ratings, and AI agent skills.",
       "description": "豆瓣命令行工具 + AI Agent Skill：查电影、剧集、图书和 Top250，导出备份豆瓣观影/读书记录，让 AI 放心地标记评分 | Douban CLI for movies, books & your ratings",
       "language": "TypeScript",
       "topics": [
@@ -3889,18 +4712,23 @@
       ],
       "html_url": "https://github.com/Marvae/douban-cli",
       "homepage": "https://www.npmjs.com/package/@marvae24/douban-cli",
-      "stargazers_count": 235,
+      "stargazers_count": 257,
       "starred_at": "2026-10-25T14:42:40Z",
+      "pushed_at": "2026-12-08T06:15:02Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "pbakaus/impeccable": {
       "categories": [
         "Developer Tool",
         "AI/ML"
       ],
-      "summary": "Design vocabulary skill that steers and audits coding agents' UI output.",
+      "summary": "Design vocabulary and review skills that steer coding agents away from AI slop.",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "topics": [
@@ -3912,18 +4740,23 @@
       ],
       "html_url": "https://github.com/pbakaus/impeccable",
       "homepage": "https://impeccable.style",
-      "stargazers_count": 111806,
+      "stargazers_count": 129995,
       "starred_at": "2026-10-29T08:03:49Z",
+      "pushed_at": "2026-12-23T12:21:43Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "guokaigdg/naive-icons": {
       "categories": [
-        "Library/Utility",
-        "Frontend Framework"
+        "Frontend Framework",
+        "Library/Utility"
       ],
-      "summary": "Hand-drawn naive folk art style SVG icon library for React.",
+      "summary": "Hand-drawn naive folk art style SVG icon library with React support.",
       "description": "A library of hand-drawn SVG icons in a naive folk art style  手绘 naive folk art 风格的 SVG 图标库",
       "language": "TypeScript",
       "topics": [
@@ -3933,18 +4766,23 @@
       ],
       "html_url": "https://github.com/guokaigdg/naive-icons",
       "homepage": "https://guokaigdg.github.io/naive-icons/",
-      "stargazers_count": 301,
+      "stargazers_count": 319,
       "starred_at": "2026-10-29T06:37:38Z",
+      "pushed_at": "2026-12-20T04:54:48Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "leemysw/yovoice": {
       "categories": [
         "AI/ML",
         "Image Processing"
       ],
-      "summary": "Offline local AI audio and music studio with TTS, voice cloning and songs.",
+      "summary": "Offline local AI audio studio for TTS, voice cloning and music generation.",
       "description": "Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.",
       "language": "TypeScript",
       "topics": [
@@ -3967,25 +4805,32 @@
       ],
       "html_url": "https://github.com/leemysw/yovoice",
       "homepage": "https://yovoice.leemysw.com",
-      "stargazers_count": 2230,
+      "stargazers_count": 2625,
       "starred_at": "2026-10-29T06:36:27Z",
+      "pushed_at": "2026-12-23T09:13:49Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "LodyAI/Lody": {
       "categories": [
         "AI/ML",
         "Developer Tool"
       ],
-      "summary": "Share and orchestrate coding agents with your team across phone and desktop.",
+      "summary": "Local-first platform for sharing and orchestrating coding agents across team devices.",
       "description": "Share coding agents with your team on phone and desktop",
       "language": "TypeScript",
       "topics": [
+        "ade",
         "agent",
         "agentic-workflow",
         "coding-agent",
         "collaboration",
+        "dsh",
         "local-first",
         "multi-agent",
         "multiplayer",
@@ -3994,35 +4839,45 @@
       ],
       "html_url": "https://github.com/LodyAI/Lody",
       "homepage": "https://lody.ai",
-      "stargazers_count": 1788,
+      "stargazers_count": 1964,
       "starred_at": "2026-11-16T09:54:05Z",
+      "pushed_at": "2026-12-23T13:22:51Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "deepseek-ai/chat-demo": {
       "categories": [
         "AI/ML",
         "Messaging/Chat"
       ],
-      "summary": "Chat demo application built with TypeScript.",
+      "summary": "Demo chat application showcasing DeepSeek model conversations.",
       "description": "Chat Demo",
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/deepseek-ai/chat-demo",
       "homepage": "https://deepseek-ai.github.io/chat-demo/",
-      "stargazers_count": 4402,
+      "stargazers_count": 5862,
       "starred_at": "2026-11-16T01:37:11Z",
+      "pushed_at": "2026-11-24T11:20:28Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "pingdotgg/t3code": {
       "categories": [
         "AI/ML",
         "Developer Tool"
       ],
-      "summary": "Control Claude Code, Codex and other coding agents remotely from any device.",
+      "summary": "Remote control and orchestration for Claude Code, Codex and other coding agents.",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "topics": [
@@ -4037,47 +4892,54 @@
       ],
       "html_url": "https://github.com/pingdotgg/t3code",
       "homepage": "https://t3.codes",
-      "stargazers_count": 63552,
+      "stargazers_count": 109412,
       "starred_at": "2026-11-14T09:35:18Z",
+      "pushed_at": "2026-12-23T13:23:14Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-11-17T12:44:06.581Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "Ivan666jjj/yuanmingyuan-restoration": {
       "categories": [
         "AI/ML",
-        "Content/CMS"
+        "Image Processing"
       ],
-      "summary": "Crowdsourced digital restoration atlas of Yuanmingyuan using AI-assisted research and public-domain images.",
-      "description": "把 1860 年前的圆明园一块一块拼回来：77 景开放共建的数字复原图册（AI 考据复原 + 公有领域图像）。Piecing the Yuanmingyuan back together, open for all.",
+      "summary": "AI-assisted digital restoration atlas of Yuanmingyuan with 3D models and open historical data.",
+      "description": "圆明园数字复原计划：以 1744《四十景图咏》、1786 西洋楼铜版画、样式雷图档等公开史料为依据的 AI 考据复原图册。116 景开放（107 已复原 / 9 待修复），107 景带 3D 模型。",
       "language": "Python",
       "topics": [
-        "ai-restoration",
+        "ai-art",
         "astro",
         "chinese-history",
-        "crowdsourcing",
         "cultural-heritage",
         "digital-humanities",
-        "generative-art",
-        "github-pages",
-        "old-summer-palace",
         "open-data",
+        "three-js",
         "yuanmingyuan"
       ],
       "html_url": "https://github.com/Ivan666jjj/yuanmingyuan-restoration",
-      "homepage": "https://Ivan666jjj.github.io/yuanmingyuan-restoration/",
+      "homepage": "https://ivan666jjj.github.io/yuanmingyuan-restoration/",
       "stargazers_count": 146,
       "starred_at": "2026-12-15T12:29:29Z",
+      "pushed_at": "2026-12-23T12:06:39Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-12-21T09:52:23.041Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "wzc520pyfm/gen-ai-pose-image": {
       "categories": [
         "AI/ML",
         "Image Processing"
       ],
-      "summary": "Generates character images from pose sketches and costumes, installable into DeepSeek Harness.",
+      "summary": "Generates character images from pose sketches and costumes using generative AI.",
       "description": "澜姿：从姿势线稿和衣装集给社区鲸鱼娘大肥鱼模特出图，调整姿势加变装，也可装进 DeepSeek Harness。Lanpose generates images of the community whale-girl Dafeiyu from pose sketches and costumes, and installs into DeepSeek Harness.",
       "language": "JavaScript",
       "topics": [
@@ -4090,18 +4952,23 @@
       ],
       "html_url": "https://github.com/wzc520pyfm/gen-ai-pose-image",
       "homepage": "https://gen-ai-pose-image.vercel.app/",
-      "stargazers_count": 1121,
+      "stargazers_count": 1127,
       "starred_at": "2026-12-15T09:31:16Z",
+      "pushed_at": "2026-12-16T03:08:05Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-12-21T09:52:23.041Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "zhushen12580/tangshi-gpt": {
       "categories": [
         "Learning/Education",
         "AI/ML"
       ],
-      "summary": "Browser-based training of a tiny GPT on Tang poetry with live visualizations.",
+      "summary": "Browser-based tiny GPT trained from scratch to write Tang poetry, with visualizations.",
       "description": "Train a ~1M-parameter character-level GPT from scratch in your browser and watch it learn to write Tang-dynasty five-character quatrains: live loss curve, samples every 50 steps, attention heatmaps. TensorFlow.js, WebGPU/WebGL, no install.",
       "language": "TypeScript",
       "topics": [
@@ -4118,18 +4985,23 @@
       ],
       "html_url": "https://github.com/zhushen12580/tangshi-gpt",
       "homepage": "https://zhushen12580.github.io/tangshi-gpt/",
-      "stargazers_count": 186,
+      "stargazers_count": 192,
       "starred_at": "2026-12-15T09:21:18Z",
+      "pushed_at": "2026-12-12T06:33:58Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-12-21T09:52:23.041Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     },
     "anthropics/claude-plugins-official": {
       "categories": [
         "Developer Tool",
         "AI/ML"
       ],
-      "summary": "Official Anthropic directory of high-quality Claude Code plugins, skills, and MCP integrations.",
+      "summary": "Official Anthropic-managed directory of high-quality Claude Code plugins and skills.",
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "language": "Python",
       "topics": [
@@ -4139,11 +5011,16 @@
       ],
       "html_url": "https://github.com/anthropics/claude-plugins-official",
       "homepage": "https://code.claude.com/docs/en/plugins",
-      "stargazers_count": 50468,
+      "stargazers_count": 50474,
       "starred_at": "2026-12-22T10:51:26Z",
+      "pushed_at": "2026-12-21T21:20:22Z",
       "fork": false,
       "archived": false,
-      "classified_at": "2026-12-23T11:39:16.566Z"
+      "outdated": false,
+      "outdated_reason": null,
+      "classified_at": "2026-12-23T13:24:34.729Z",
+      "dormant": false,
+      "dormant_reason": null
     }
   },
   "repo_url": "https://github.com/coreycao/gitstar-auto-classifier",
