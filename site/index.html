@@ -3,460 +3,322 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>⭐ GitHub Star Classifier</title>
+<meta name="description" content="A star atlas of GitHub repositories, auto-classified into constellations by LLM.">
+<title>Star Atlas · GitHub stars, charted</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%B6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-  /* ===== Dark theme (default) ===== */
+  /* ===== Tokens ===== */
   :root, [data-theme="dark"] {
-    --radius: 10px;
-    --radius-sm: 8px;
-    --bg-primary: #0a0a0f;
-    --bg-secondary: #12121a;
-    --bg-card: #1a1a28;
-    --bg-card-hover: #22223a;
-    --border: #2a2a3e;
-    --text-primary: #e8e8f0;
-    --text-secondary: #8888a8;
-    --text-muted: #5a5a78;
-    --accent: #6c5ce7;
-    --accent-light: #a29bfe;
-    --accent-glow: rgba(108, 92, 231, 0.15);
-    --tag-bg: rgba(108, 92, 231, 0.12);
-    --tag-border: rgba(108, 92, 231, 0.2);
-    --header-bg: rgba(18, 18, 26, 0.92);
-    --card-shadow: rgba(0, 0, 0, 0.3);
-    --fork-bg: #5a5a78;
-    --fork-color: #0a0a0f;
+    --sky: #0a0f1e;            /* night sky, page */
+    --sky-hi: #101a33;         /* raised sky, header */
+    --plate: #121b33;          /* catalog plate cell */
+    --plate-hi: #172242;       /* plate hover */
+    --line: #243254;           /* hairlines */
+    --line-hi: #35487e;
+    --ink: #e7eaf4;            /* moonlight text */
+    --dust: #96a0be;           /* secondary text */
+    --faint: #5c6884;          /* quiet glyphs */
+    --gold: #e9b44c;           /* starlight */
+    --gold-hi: #f3c96e;
+    --glow: rgba(233, 180, 76, .38);
+    --chain: rgba(63, 84, 138, .55);
+    --masthead-bg: rgba(10, 15, 30, .84);
+    --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+    --font-sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   }
-
-  /* ===== Light theme ===== */
   [data-theme="light"] {
-    --bg-primary: #f5f5fa;
-    --bg-secondary: #ffffff;
-    --bg-card: #ffffff;
-    --bg-card-hover: #f0f0f8;
-    --border: #e0e0ec;
-    --text-primary: #1a1a2e;
-    --text-secondary: #55557a;
-    --text-muted: #8888a0;
-    --accent: #6c5ce7;
-    --accent-light: #5a4bd6;
-    --accent-glow: rgba(108, 92, 231, 0.1);
-    --tag-bg: rgba(108, 92, 231, 0.08);
-    --tag-border: rgba(108, 92, 231, 0.15);
-    --header-bg: rgba(255, 255, 255, 0.92);
-    --card-shadow: rgba(0, 0, 0, 0.06);
-    --fork-bg: #aaa;
-    --fork-color: #fff;
+    --sky: #e8edf7;            /* day sky */
+    --sky-hi: #f2f5fb;
+    --plate: #ffffff;
+    --plate-hi: #f6f9fd;
+    --line: #bcc7dd;
+    --line-hi: #8fa2c8;
+    --ink: #1d2333;
+    --dust: #4d5a75;
+    --faint: #5d6884;
+    --gold: #7f5c0c;
+    --gold-hi: #5f4506;
+    --glow: transparent;
+    --chain: rgba(90, 108, 155, .9);
+    --masthead-bg: rgba(232, 237, 247, .86);
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
+  html { scroll-behavior: smooth; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
-    background: var(--bg-primary);
-    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 15px;
     line-height: 1.6;
-    min-height: 100vh;
-    transition: background 0.3s, color 0.3s;
+    background: var(--sky);
+    color: var(--ink);
+    transition: background .3s, color .3s;
   }
+  button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 2px; }
 
-  /* Header */
-  .header {
-    background: var(--header-bg);
-    border-bottom: 1px solid var(--border);
-    padding: 0.75rem 1.5rem;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    transition: padding 0.3s, background 0.3s;
+  /* ===== Masthead (sticky) ===== */
+  .masthead {
+    position: sticky; top: 0; z-index: 20;
+    background: var(--masthead-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
   }
-
-  .header-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
+  .masthead-inner {
+    max-width: 1180px; margin: 0 auto; padding: .8rem 1.5rem;
+    display: flex; align-items: center; gap: 1.25rem;
   }
-
-  .header-left {
-    display: flex;
-    align-items: baseline;
-    gap: 0.6rem;
-    flex-shrink: 0;
-  }
-
-  .header h1 {
-    font-size: 1.1rem;
-    font-weight: 700;
-    background: linear-gradient(135deg, #6c5ce7, #fd79a8);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+  .wordmark {
+    font-family: var(--font-serif);
+    font-size: 1.28rem; letter-spacing: .01em;
     white-space: nowrap;
   }
-
-  .header .subtitle {
-    color: var(--text-muted);
-    font-size: 0.72rem;
-    white-space: nowrap;
-  }
-
-  /* Stats bar */
-  .stats-bar {
+  .wordmark .sigil { color: var(--gold); margin-right: .3rem; }
+  .search {
+    flex: 1; max-width: 380px; margin-left: auto;
     display: flex;
-    gap: 0.5rem;
-    flex-wrap: wrap;
-    transition: all 0.3s;
   }
-
-  .stat-pill {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 0.2rem 0.65rem;
-    font-size: 0.75rem;
-    color: var(--text-secondary);
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3rem;
+  .search input {
+    width: 100%; padding: .34rem .2rem;
+    background: transparent; border: none;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink); font: inherit; font-size: .9rem;
+    transition: border-color .2s;
   }
-
-  .stat-pill strong {
-    color: var(--text-primary);
-    font-weight: 600;
-  }
-
-  /* Search */
-  .search-box {
-    position: relative;
-    flex: 1;
-    max-width: 340px;
-    min-width: 160px;
-  }
-
-  .search-box input {
-    width: 100%;
-    padding: 0.45rem 0.9rem 0.45rem 2.2rem;
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-    color: var(--text-primary);
-    font-size: 0.85rem;
-    outline: none;
-    transition: border-color 0.2s, box-shadow 0.2s, background 0.3s;
-  }
-
-  .search-box input:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px var(--accent-glow);
-  }
-
-  .search-box input::placeholder { color: var(--text-muted); }
-
-  .search-box::before {
-    content: '🔍';
-    position: absolute;
-    left: 0.7rem;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 0.8rem;
-    pointer-events: none;
-  }
-
-  /* Theme toggle */
+  .search input::placeholder { color: var(--faint); }
+  .search input:focus { outline: none; border-bottom-color: var(--gold); }
   .theme-toggle {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 0.35rem 0.6rem;
-    cursor: pointer;
-    font-size: 1rem;
-    line-height: 1;
-    transition: background 0.2s, border-color 0.2s;
-    flex-shrink: 0;
+    font-size: 1.05rem; line-height: 1; padding: .3rem .45rem;
+    border-radius: 6px; color: var(--dust);
+    transition: color .2s;
   }
+  .theme-toggle:hover { color: var(--gold); }
 
-  .theme-toggle:hover {
-    border-color: var(--accent);
+  /* ===== Sky header ===== */
+  .sky { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .starfield {
+    position: absolute; inset: 0; pointer-events: none; opacity: .5;
+    background-image:
+      radial-gradient(1px 1px at 22px 34px, rgba(244,246,255,.7) 50%, transparent 51%),
+      radial-gradient(1px 1px at 118px 12px, rgba(244,246,255,.4) 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 71px 88px, rgba(244,246,255,.5) 50%, transparent 51%),
+      radial-gradient(1px 1px at 168px 61px, rgba(244,246,255,.35) 50%, transparent 51%);
+    background-size: 210px 120px;
+    transition: opacity .4s;
   }
-
-  /* Main layout */
-  .main {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 1.5rem;
+  [data-theme="light"] .starfield { opacity: 0; }
+  .sky-inner {
+    position: relative; max-width: 1180px; margin: 0 auto;
+    padding: 2.6rem 1.5rem 1.2rem;
   }
-
-  .layout {
-    display: grid;
-    grid-template-columns: 220px 1fr;
-    gap: 1.5rem;
-    align-items: start;
+  .atlas-line {
+    font-family: var(--font-serif);
+    font-size: clamp(1.35rem, 3vw, 1.9rem);
+    line-height: 1.25; max-width: 34em;
   }
-
-  @media (max-width: 768px) {
-    .layout {
-      grid-template-columns: 1fr;
-    }
-    .sidebar { order: -1; }
-    .sidebar-inner {
-      display: flex !important;
-      overflow-x: auto;
-      gap: 0.5rem;
-      padding-bottom: 0.5rem;
-      -webkit-overflow-scrolling: touch;
-    }
-    .sidebar-inner::-webkit-scrollbar { height: 4px; }
-    .sidebar-inner::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
-    .cat-btn { white-space: nowrap; }
-    .stats-bar { display: none; }
+  .atlas-line em { font-style: italic; }
+  .atlas-sub {
+    margin-top: .35rem; font-size: .8rem; color: var(--faint);
+    font-variant-numeric: tabular-nums;
   }
-
-  /* Sidebar categories */
-  .sidebar-inner {
-    position: sticky;
-    top: 70px;
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
+  #chart { display: block; width: 100%; height: auto; margin-top: .4rem; }
+  .chain { fill: none; stroke: var(--chain); stroke-width: 1.2; }
+  .star { cursor: pointer; }
+  .star .hit { fill: transparent; }
+  .star .orb {
+    fill: var(--gold);
+    filter: drop-shadow(0 0 5px var(--glow));
+    transition: opacity 2s, r .2s;
+    animation: twinkle 5.2s ease-in-out infinite alternate;
   }
+  .star:hover .orb, .star:focus-visible .orb { fill: var(--gold-hi); }
+  .star.active .orb { stroke: var(--ink); stroke-width: 1.4; }
+  .star.active .ring { stroke: var(--gold); stroke-width: 1; fill: none; }
+  @keyframes twinkle { from { opacity: .72; } to { opacity: 1; } }
 
-  .cat-btn {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0.4rem 0.65rem;
-    background: transparent;
-    border: 1px solid transparent;
-    border-radius: var(--radius-sm);
-    color: var(--text-secondary);
-    font-size: 0.82rem;
-    cursor: pointer;
-    transition: all 0.15s;
-    text-align: left;
+  /* ===== Atlas layout ===== */
+  .atlas {
+    max-width: 1180px; margin: 0 auto; padding: 0 1.5rem 3rem;
+    display: grid; grid-template-columns: 230px 1fr; gap: 2rem; align-items: start;
   }
-
-  .cat-btn:hover {
-    background: var(--bg-card);
-    color: var(--text-primary);
+  .index { position: sticky; top: 62px; padding-top: 1.6rem; }
+  .index nav {
+    display: flex; flex-direction: column;
+    max-height: calc(100vh - 120px); overflow-y: auto;
+    scrollbar-width: thin;
   }
-
-  .cat-btn.active {
-    background: var(--accent-glow);
-    border-color: var(--accent);
-    color: var(--accent-light);
-    font-weight: 500;
+  .index nav::-webkit-scrollbar { width: 3px; }
+  .index nav::-webkit-scrollbar-thumb { background: var(--line); }
+  .index-title {
+    font-family: var(--font-serif); font-style: italic; font-weight: 400;
+    font-size: 1.05rem; color: var(--dust); margin-bottom: .55rem;
   }
-
-  .cat-btn .count {
-    font-size: 0.7rem;
-    background: var(--bg-card);
-    padding: 0.05rem 0.45rem;
-    border-radius: 10px;
-    min-width: 22px;
-    text-align: center;
+  .index-item {
+    display: flex; justify-content: space-between; align-items: baseline; gap: .6rem;
+    width: 100%; padding: .3rem .55rem .3rem .8rem;
+    border-left: 2px solid transparent;
+    color: var(--dust); font-size: .88rem; text-align: left;
+    transition: color .15s, border-color .15s;
   }
-
-  .cat-btn.active .count {
-    background: var(--accent);
-    color: #fff;
+  .index-item .n { font-size: .78rem; color: var(--faint); font-variant-numeric: tabular-nums; }
+  .index-item:hover { color: var(--ink); }
+  .index-item.active {
+    color: var(--ink); border-left-color: var(--gold);
   }
+  .index-item.active .n { color: var(--gold); }
 
-  /* Repo grid */
-  .repo-grid {
+  /* ===== Plates (catalog grid) ===== */
+  .plates-wrap { padding-top: 1.6rem; }
+  .plates {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 0.75rem;
+    gap: 1px; background: var(--line);
+    border: 1px solid var(--line);
   }
-
-  .repo-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 0.9rem 1rem;
-    transition: all 0.2s;
-    cursor: default;
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
+  .plate {
+    background: var(--plate);
+    padding: 1.05rem 1.15rem 1rem;
+    display: flex; flex-direction: column; gap: .5rem;
+    transition: background .15s;
   }
-
-  .repo-card:hover {
-    background: var(--bg-card-hover);
-    border-color: var(--accent);
-    transform: translateY(-2px);
-    box-shadow: 0 4px 20px var(--card-shadow);
+  .plate:hover { background: var(--plate-hi); }
+  .plate-name { font-size: .92rem; font-weight: 600; line-height: 1.35; }
+  .plate-name a { color: var(--ink); text-decoration: none; }
+  .plate-name a:hover { color: var(--gold-hi); }
+  .plate-name .spark {
+    color: var(--faint); margin-right: .4rem;
+    transition: color .25s, text-shadow .25s;
   }
-
-  .repo-card .repo-name {
-    font-weight: 600;
-    font-size: 0.9rem;
-    text-decoration: none;
-    color: var(--text-primary);
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    transition: color 0.15s;
+  .plate:hover .spark {
+    color: var(--gold);
+    text-shadow: 0 0 8px var(--glow);
   }
-
-  .repo-card .repo-name:hover {
-    color: var(--accent-light);
+  .fork {
+    font-size: .66rem; color: var(--faint);
+    border: 1px solid var(--line); border-radius: 4px;
+    padding: 0 .3rem; margin-left: .45rem;
+    vertical-align: 2px; font-weight: 400;
   }
-
-  .repo-card .repo-name .fork-badge {
-    font-size: 0.6rem;
-    background: var(--fork-bg);
-    color: var(--fork-color);
-    padding: 0.05rem 0.35rem;
-    border-radius: 4px;
-    font-weight: 600;
-    text-transform: uppercase;
+  .plate-sum {
+    font-size: .85rem; color: var(--dust); line-height: 1.5; flex: 1;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
-
-  .repo-card .summary {
-    font-size: 0.8rem;
-    color: var(--text-secondary);
-    line-height: 1.5;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+  .plate-meta {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: .78rem; color: var(--dust); font-variant-numeric: tabular-nums;
   }
-
-  .repo-card .meta {
-    display: flex;
-    align-items: center;
-    gap: 0.65rem;
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    flex-wrap: wrap;
+  .lang { display: inline-flex; align-items: center; gap: .35rem; }
+  .lang .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .plate-meta .starcount { color: var(--faint); }
+  .plate-meta .starcount b { color: var(--gold); font-weight: 400; margin-right: .2rem; }
+  .plate-cats { display: flex; gap: .35rem; flex-wrap: wrap; }
+  .chip {
+    font-size: .7rem; padding: .05rem .5rem;
+    border: 1px solid var(--line-hi); border-radius: 999px;
+    color: var(--dust);
   }
+  .chip-lead { color: var(--ink); border-color: var(--line-hi); }
 
-  .repo-card .meta span {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.25rem;
+  .empty {
+    display: none; padding: 4rem 1rem; text-align: center; color: var(--dust);
   }
-
-  .repo-card .tags {
-    display: flex;
-    gap: 0.25rem;
-    flex-wrap: wrap;
+  .empty p { font-family: var(--font-serif); font-style: italic; font-size: 1.1rem; margin-bottom: 1rem; }
+  .empty button {
+    border-bottom: 1px solid var(--gold); color: var(--gold); padding-bottom: 1px;
   }
+  .empty button:hover { color: var(--gold-hi); border-bottom-color: var(--gold-hi); }
 
-  .repo-card .tag {
-    font-size: 0.68rem;
-    padding: 0.1rem 0.45rem;
-    border-radius: 10px;
-    background: var(--tag-bg);
-    color: var(--accent-light);
-    border: 1px solid var(--tag-border);
+  /* ===== Colophon ===== */
+  .colophon {
+    border-top: 1px solid var(--line);
+    padding: 1.6rem 1.5rem 2.2rem;
+    text-align: center; font-size: .8rem; color: var(--faint);
   }
+  .colophon a { color: var(--dust); text-decoration: none; border-bottom: 1px solid var(--line-hi); }
+  .colophon a:hover { color: var(--gold-hi); border-bottom-color: var(--gold); }
+  .colophon .sigil { color: var(--gold); margin: 0 .15rem; }
 
-  .lang-dot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    display: inline-block;
-  }
-
-  /* Empty state */
-  .empty-state {
-    text-align: center;
-    padding: 4rem 1rem;
-    color: var(--text-muted);
-  }
-
-  .empty-state .icon { font-size: 3rem; margin-bottom: 1rem; }
-  .empty-state p { font-size: 0.95rem; }
-
-  /* Footer */
-  .footer {
-    text-align: center;
-    padding: 2rem 1rem;
-    color: var(--text-muted);
-    font-size: 0.78rem;
-    border-top: 1px solid var(--border);
-    margin-top: 3rem;
-  }
-
-  .footer a {
-    color: var(--accent-light);
-    text-decoration: none;
-  }
-
-  /* Animations */
-  @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(8px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  .repo-card { animation: fadeIn 0.3s ease-out both; }
-
+  /* ===== Loading ===== */
   .loading {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 50vh;
-    flex-direction: column;
-    gap: 1rem;
-    color: var(--text-muted);
+    display: flex; flex-direction: column; align-items: center; gap: .8rem;
+    padding: 6rem 1rem; color: var(--faint);
   }
+  .loading .sigil { font-size: 1.8rem; color: var(--gold); animation: twinkle 1.6s ease-in-out infinite alternate; }
 
-  .loading .spinner {
-    width: 32px;
-    height: 32px;
-    border: 3px solid var(--border);
-    border-top-color: var(--accent);
-    border-radius: 50%;
-    animation: spin 0.8s linear infinite;
+  /* ===== Responsive ===== */
+  @media (max-width: 880px) {
+    .theme-toggle { padding: .45rem .6rem; }
+    .atlas { grid-template-columns: 1fr; gap: 0; }
+    .index { position: static; min-width: 0; padding-top: .4rem; margin-bottom: 1rem; }
+    .index nav {
+      flex-direction: row; max-height: none; overflow: visible;
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      padding-bottom: .4rem;
+    }
+    .index-title { display: none; }
+    .index-item {
+      display: inline-flex; width: auto; white-space: nowrap;
+      flex-shrink: 0;
+      border: 1px solid var(--line); border-left: 2px solid transparent;
+      border-radius: 999px; padding: .25rem .8rem; margin-right: .4rem;
+    }
+    .index-item.active { border-color: var(--gold); }
   }
-
-  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (max-width: 560px) {
+    .masthead-inner { flex-wrap: wrap; gap: .6rem; padding: .7rem 1rem; }
+    .search { max-width: none; order: 3; flex-basis: 100%; }
+    .sky-inner { padding: 1.8rem 1rem 1rem; }
+    .atlas { padding: 0 1rem 2.5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .star .orb { animation: none; }
+    * { transition: none !important; }
+  }
 </style>
 </head>
 <body>
 
-<div class="header">
-  <div class="header-inner">
-    <div class="header-left">
-      <h1>⭐ GitHub Star Classifier</h1>
-      <span class="subtitle" id="subtitle">Loading...</span>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="wordmark"><span class="sigil">✶</span>Star Atlas</p>
+    <div class="search">
+      <input type="text" id="search" placeholder="Search repos, languages, topics…" autocomplete="off" aria-label="Search repositories">
     </div>
-    <div class="stats-bar" id="stats-bar"></div>
-    <div class="search-box">
-      <input type="text" id="search" placeholder="Search repos, languages, categories..." autocomplete="off" />
-    </div>
-    <button class="theme-toggle" id="theme-toggle" title="Toggle theme">🌙</button>
+    <button class="theme-toggle" id="theme-toggle" title="Toggle theme" aria-label="Toggle light or dark theme">☾</button>
+  </div>
+</header>
+
+<div class="sky">
+  <div class="starfield" aria-hidden="true"></div>
+  <div class="sky-inner">
+    <p class="atlas-line" id="atlas-line">Charting the sky…</p>
+    <p class="atlas-sub" id="atlas-sub"></p>
+    <svg id="chart" viewBox="0 0 1000 190" role="group" aria-label="Category map: each star is a category, sized by repository count"></svg>
   </div>
 </div>
 
-<div class="main">
-  <div id="loading" class="loading">
-    <div class="spinner"></div>
-    <span>Loading classifications...</span>
-  </div>
-  <div class="layout" id="app" style="display:none;">
-    <aside class="sidebar">
-      <div class="sidebar-inner" id="categories"></div>
-    </aside>
-    <div>
-      <div class="repo-grid" id="repos"></div>
-      <div class="empty-state" id="empty" style="display:none;">
-        <div class="icon">🔍</div>
-        <p>No repos match your search.</p>
-      </div>
+<main class="atlas">
+  <aside class="index" aria-label="Category index">
+    <h2 class="index-title">Constellations</h2>
+    <nav id="constellations"></nav>
+  </aside>
+  <section class="plates-wrap">
+    <div class="loading" id="loading"><span class="sigil">✶</span><span>Charting the sky…</span></div>
+    <div class="plates" id="plates" style="display:none"></div>
+    <div class="empty" id="empty">
+      <p>No stars match this search.</p>
+      <button id="clear-search">Clear search</button>
     </div>
-  </div>
-</div>
+  </section>
+</main>
 
-<div class="footer">
-  Generated by <a id="footer-link" href="https://github.com/" target="_blank">gitstar-auto-classifier</a>
-  · Powered by <span id="footer-model">LLM</span>
-</div>
+<footer class="colophon">
+  <p>Charted by <a id="footer-link" href="https://github.com/" target="_blank" rel="noopener">gitstar-auto-classifier</a>, auto-classified with <span id="footer-model">an LLM</span><span class="sigil">✶</span></p>
+</footer>
 
 <script>
 const LANG_COLORS = {
@@ -473,167 +335,237 @@ const LANG_COLORS = {
 
 let DATA = null;
 let activeCategory = 'All';
-let searchQuery = '';
+let query = '';
 
-// Theme
-function getPreferredTheme() {
-  const saved = localStorage.getItem('theme');
-  if (saved) return saved;
-  return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-}
-
-function setTheme(theme) {
-  document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem('theme', theme);
-  document.getElementById('theme-toggle').textContent = theme === 'dark' ? '🌙' : '☀️';
-}
-
-document.getElementById('theme-toggle').addEventListener('click', () => {
-  const current = document.documentElement.getAttribute('data-theme');
-  setTheme(current === 'dark' ? 'light' : 'dark');
-});
-
-setTheme(getPreferredTheme());
-
-// Init
-async function init() {
-  try {
-    const res = await fetch('data/classifications.json');
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    DATA = await res.json();
-    // Footer: link to this fork's repo + show the configured LLM model
-    if (DATA.repo_url) {
-      const a = document.getElementById('footer-link');
-      if (a) a.href = DATA.repo_url;
-    }
-    if (DATA.llm_model) {
-      const m = document.getElementById('footer-model');
-      if (m) m.textContent = DATA.llm_model;
-    }
-    document.getElementById('loading').style.display = 'none';
-    document.getElementById('app').style.display = '';
-    render();
-  } catch (e) {
-    document.getElementById('loading').innerHTML =
-      `<div style="color:#fd79a8">Failed to load data: ${e.message}</div>`;
-  }
-}
-
-function getCategories() {
-  const counts = {};
-  let total = 0;
-  for (const repo of Object.values(DATA.repos)) {
-    total++;
-    for (const cat of repo.categories || []) {
-      counts[cat] = (counts[cat] || 0) + 1;
-    }
-  }
-  return { counts, total };
-}
-
-function getFilteredRepos() {
-  let repos = Object.entries(DATA.repos).map(([name, r]) => ({ fullName: name, ...r }));
-
-  if (activeCategory !== 'All') {
-    repos = repos.filter(r => (r.categories || []).includes(activeCategory));
-  }
-
-  if (searchQuery) {
-    const q = searchQuery.toLowerCase();
-    repos = repos.filter(r =>
-      r.fullName.toLowerCase().includes(q) ||
-      (r.summary || '').toLowerCase().includes(q) ||
-      (r.description || '').toLowerCase().includes(q) ||
-      (r.language || '').toLowerCase().includes(q) ||
-      (r.categories || []).some(c => c.toLowerCase().includes(q)) ||
-      (r.topics || []).some(t => t.toLowerCase().includes(q))
-    );
-  }
-
-  repos.sort((a, b) => (b.stargazers_count || 0) - (a.stargazers_count || 0));
-  return repos;
-}
-
+/* ---- utilities ---- */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+function hash(s) { let h = 5381; for (const c of String(s)) h = (h * 33 + c.charCodeAt(0)) >>> 0; return h; }
 function formatStars(n) {
   if (!n) return '0';
   if (n >= 1000) return (n / 1000).toFixed(1) + 'k';
   return String(n);
 }
 
-function esc(s) {
-  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+/* ---- theme ---- */
+function getPreferredTheme() {
+  const saved = localStorage.getItem('theme');
+  if (saved) return saved;
+  return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+}
+function setTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem('theme', theme);
+  $('theme-toggle').textContent = theme === 'dark' ? '☾' : '☀';
+}
+$('theme-toggle').addEventListener('click', () => {
+  setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+});
+setTheme(getPreferredTheme());
+
+/* ---- data ---- */
+function getCategoryCounts() {
+  const counts = {};
+  for (const repo of Object.values(DATA.repos)) {
+    for (const cat of repo.categories || []) counts[cat] = (counts[cat] || 0) + 1;
+  }
+  return counts;
+}
+function filteredRepos() {
+  let repos = Object.entries(DATA.repos).map(([name, r]) => ({ fullName: name, ...r }));
+  if (activeCategory !== 'All') {
+    repos = repos.filter((r) => (r.categories || []).includes(activeCategory));
+  }
+  if (query) {
+    const q = query.toLowerCase();
+    repos = repos.filter((r) =>
+      r.fullName.toLowerCase().includes(q) ||
+      (r.summary || '').toLowerCase().includes(q) ||
+      (r.description || '').toLowerCase().includes(q) ||
+      (r.language || '').toLowerCase().includes(q) ||
+      (r.categories || []).some((c) => c.toLowerCase().includes(q)) ||
+      (r.topics || []).some((t) => t.toLowerCase().includes(q))
+    );
+  }
+  repos.sort((a, b) => (b.stargazers_count || 0) - (a.stargazers_count || 0));
+  return repos;
 }
 
-function render() {
-  const { counts, total } = getCategories();
+/* ---- sky chart: categories as a constellation chain ---- */
+function buildChart(counts) {
+  const svg = $('chart');
+  const W = 1000, H = 190, PAD = 56;
+  const cats = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  if (cats.length === 0) { svg.style.display = 'none'; return; }
 
-  // Subtitle
-  const date = DATA.last_run ? new Date(DATA.last_run).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : 'N/A';
-  document.getElementById('subtitle').textContent = `Updated ${date}`;
+  const pts = cats.map(([name, count], i) => {
+    const t = cats.length === 1 ? 0.5 : i / (cats.length - 1);
+    const x = PAD + t * (W - 2 * PAD);
+    const jitter = (hash(name) % 48) - 24;
+    const y = H * 0.55 + Math.sin(i * 2.399) * H * 0.22 + jitter * 0.6;
+    const r = Math.min(13, 3 + Math.sqrt(count) * 1.35);
+    return { name, count, x, y, r, delay: hash(name) % 5200 };
+  });
 
-  // Stats
-  const catCount = Object.keys(counts).length;
-  document.getElementById('stats-bar').innerHTML = `
-    <span class="stat-pill">⭐ <strong>${total}</strong> repos</span>
-    <span class="stat-pill">📂 <strong>${catCount}</strong> categories</span>
-  `;
-
-  // Categories
-  const catsHtml = [`<button class="cat-btn ${activeCategory === 'All' ? 'active' : ''}" onclick="selectCategory('All')">All <span class="count">${total}</span></button>`];
-  const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
-  for (const [cat, count] of sorted) {
-    catsHtml.push(`<button class="cat-btn ${activeCategory === cat ? 'active' : ''}" onclick="selectCategory('${cat.replace(/'/g, "\\'")}')">${esc(cat)} <span class="count">${count}</span></button>`);
+  const ns = 'http://www.w3.org/2000/svg';
+  svg.innerHTML = '';
+  if (pts.length > 1) {
+    const d = pts.map((p, i) => `${i ? 'L' : 'M'}${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+    const chain = document.createElementNS(ns, 'path');
+    chain.setAttribute('d', d);
+    chain.setAttribute('class', 'chain');
+    svg.appendChild(chain);
   }
-  document.getElementById('categories').innerHTML = catsHtml.join('');
+  for (const p of pts) {
+    const g = document.createElementNS(ns, 'g');
+    g.setAttribute('class', 'star');
+    g.setAttribute('tabindex', '0');
+    g.setAttribute('role', 'button');
+    g.setAttribute('aria-pressed', 'false');
+    g.setAttribute('aria-label', `Filter by ${p.name} (${p.count} ${p.count === 1 ? 'repository' : 'repositories'})`);
+    g.dataset.cat = p.name;
 
-  // Repos
-  const repos = getFilteredRepos();
-  const grid = document.getElementById('repos');
-  const empty = document.getElementById('empty');
+    // <title> first: SVG accessibility computes it as the group's label.
+    const title = document.createElementNS(ns, 'title');
+    title.textContent = `${p.name} — ${p.count}`;
+    g.appendChild(title);
+
+    const hit = document.createElementNS(ns, 'circle');
+    hit.setAttribute('cx', p.x); hit.setAttribute('cy', p.y);
+    hit.setAttribute('r', p.r + 9); hit.setAttribute('class', 'hit');
+    g.appendChild(hit);
+
+    const orb = document.createElementNS(ns, 'circle');
+    orb.setAttribute('cx', p.x); orb.setAttribute('cy', p.y);
+    orb.setAttribute('r', p.r); orb.setAttribute('class', 'orb');
+    orb.style.animationDelay = `-${p.delay}ms`;
+    g.appendChild(orb);
+
+    g.addEventListener('click', () => selectCategory(p.name));
+    g.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectCategory(p.name); }
+    });
+    svg.appendChild(g);
+  }
+}
+
+function syncChartActive() {
+  for (const g of $('chart').querySelectorAll('.star')) {
+    const on = g.dataset.cat === activeCategory;
+    g.setAttribute('aria-pressed', String(on));
+    g.classList.toggle('active', on);
+    let ring = g.querySelector('.ring');
+    if (on && !ring) {
+      const orb = g.querySelector('.orb');
+      ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      ring.setAttribute('cx', orb.getAttribute('cx'));
+      ring.setAttribute('cy', orb.getAttribute('cy'));
+      ring.setAttribute('r', parseFloat(orb.getAttribute('r')) + 4);
+      ring.setAttribute('class', 'ring');
+      g.appendChild(ring);
+    } else if (!on && ring) {
+      ring.remove();
+    }
+  }
+}
+
+/* ---- index ---- */
+function buildIndex(counts) {
+  const total = Object.keys(DATA.repos).length;
+  const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  const items = [`<button class="index-item ${activeCategory === 'All' ? 'active' : ''}" data-cat="All"><span>All stars</span><span class="n">${total}</span></button>`];
+  for (const [cat, count] of sorted) {
+    items.push(`<button class="index-item ${activeCategory === cat ? 'active' : ''}" data-cat="${esc(cat)}"><span>${esc(cat)}</span><span class="n">${count}</span></button>`);
+  }
+  $('constellations').innerHTML = items.join('');
+  for (const btn of $('constellations').querySelectorAll('.index-item')) {
+    btn.addEventListener('click', () => selectCategory(btn.dataset.cat));
+  }
+}
+
+/* ---- plates ---- */
+function buildPlates() {
+  const repos = filteredRepos();
+  const plates = $('plates');
+  const empty = $('empty');
 
   if (repos.length === 0) {
-    grid.innerHTML = '';
+    plates.style.display = 'none';
     empty.style.display = '';
   } else {
+    plates.style.display = '';
     empty.style.display = 'none';
-    grid.innerHTML = repos.map((r, i) => {
+    plates.innerHTML = repos.map((r) => {
       const langColor = LANG_COLORS[r.language] || '#8b8b8b';
-      const tags = (r.categories || []).map(c => `<span class="tag">${esc(c)}</span>`).join('');
-      const fork = r.fork ? '<span class="fork-badge">fork</span>' : '';
+      const chips = (r.categories || []).map((c, i) =>
+        `<span class="chip ${i === 0 ? 'chip-lead' : ''}">${esc(c)}</span>`).join('');
       return `
-        <div class="repo-card" style="animation-delay:${Math.min(i*0.02,0.4)}s">
-          <a class="repo-name" href="${r.html_url}" target="_blank" rel="noopener">
-            ${esc(r.fullName)} ${fork}
-          </a>
-          <div class="summary">${esc(r.summary || r.description || '')}</div>
-          <div class="meta">
-            ${r.language ? `<span><span class="lang-dot" style="background:${langColor}"></span> ${esc(r.language)}</span>` : ''}
-            <span>⭐ ${formatStars(r.stargazers_count)}</span>
-          </div>
-          <div class="tags">${tags}</div>
+      <article class="plate">
+        <h3 class="plate-name">
+          <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><span class="spark">✶</span>${esc(r.fullName)}</a>${r.fork ? '<span class="fork">fork</span>' : ''}
+        </h3>
+        <p class="plate-sum">${esc(r.summary || r.description || '')}</p>
+        <div class="plate-meta">
+          <span class="lang">${r.language ? `<i class="dot" style="background:${langColor}"></i>${esc(r.language)}` : ''}</span>
+          <span class="starcount"><b>★</b>${formatStars(r.stargazers_count)}</span>
         </div>
-      `;
+        <div class="plate-cats">${chips}</div>
+      </article>`;
     }).join('');
   }
 }
 
+/* ---- orchestration ---- */
 function selectCategory(cat) {
   activeCategory = cat;
-  render();
-  if (window.innerWidth <= 768) {
-    document.getElementById('repos').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  for (const btn of $('constellations').querySelectorAll('.index-item')) {
+    btn.classList.toggle('active', btn.dataset.cat === cat);
+  }
+  syncChartActive();
+  buildPlates();
+  if (window.innerWidth <= 880) {
+    document.querySelector('.plates-wrap').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 }
 
-// Search
-let searchTimeout;
-document.getElementById('search').addEventListener('input', (e) => {
-  clearTimeout(searchTimeout);
-  searchTimeout = setTimeout(() => {
-    searchQuery = e.target.value.trim();
-    render();
-  }, 200);
+let searchTimer;
+$('search').addEventListener('input', (e) => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => { query = e.target.value.trim(); buildPlates(); }, 150);
 });
+$('clear-search').addEventListener('click', () => {
+  $('search').value = ''; query = ''; buildPlates(); $('search').focus();
+});
+
+async function init() {
+  try {
+    const res = await fetch('data/classifications.json');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    DATA = await res.json();
+
+    const counts = getCategoryCounts();
+    const total = Object.keys(DATA.repos).length;
+    const nCats = Object.keys(counts).length;
+    const date = DATA.last_run
+      ? new Date(DATA.last_run).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })
+      : 'N/A';
+
+    $('atlas-line').innerHTML =
+      `A sky of <em>${total}</em> starred repositories, charted into ${nCats} constellations.`;
+    $('atlas-sub').textContent = `Auto-classified by LLM. Updated ${date}.`;
+
+    if (DATA.repo_url) $('footer-link').href = DATA.repo_url;
+    if (DATA.llm_model) $('footer-model').textContent = DATA.llm_model;
+
+    buildChart(counts);
+    buildIndex(counts);
+    $('loading').style.display = 'none';
+    buildPlates();
+  } catch (e) {
+    $('loading').innerHTML = `<p style="font-family:var(--font-serif);font-style:italic;font-size:1.1rem">The star data could not be loaded (${esc(e.message)}).</p>`;
+  }
+}
 
 init();
 </script>
